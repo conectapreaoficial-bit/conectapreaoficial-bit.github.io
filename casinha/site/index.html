@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Casinha Preá – links</title>
+<title>Casinha Preá – Culinária afetiva no Preá</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/500-italic.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/work-sans@5/400.css">
@@ -13,140 +13,227 @@
 <style>
 :root{--cacau:#6B4A35;--salvia:#7E8C74;--mostarda:#C9A85C;--ardosia:#2F343D;--cal:#F3EEE6;--palha:#E4DACB;--tinta:#2A2622;--cinza:#6A645C}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Work Sans",system-ui,sans-serif;color:var(--tinta);background:#1E2127;line-height:1.5;font-size:16px}
+html{scroll-behavior:smooth}
+body{font-family:"Work Sans",system-ui,sans-serif;color:var(--tinta);background:var(--cal);line-height:1.65;font-size:18px}
 img{display:block;width:100%;height:100%;object-fit:cover}
-a{color:inherit;text-decoration:none}
+a{color:inherit}
 :focus-visible{outline:3px solid var(--mostarda);outline-offset:3px}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:500;line-height:1.04;letter-spacing:-.01em}
 em{font-style:italic}
-.col{max-width:460px;margin:0 auto;background:var(--cal);min-height:100vh;overflow:hidden}
-.demo{background:#1E2127;color:#d9d2c4;font-size:12px;text-align:center;padding:6px 14px}
-.capa{position:relative;height:540px;color:#fff;background:var(--ardosia)}
-.capa>img{position:absolute;inset:0;object-position:50% 70%}
-.capa::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,22,20,.55) 0%,rgba(25,22,20,0) 25%,rgba(25,22,20,.2) 50%,rgba(25,22,20,.92) 100%)}
-.marca{position:absolute;top:12px;left:16px;z-index:3;display:flex;align-items:center;gap:8px}
-.marca svg{width:34px;height:34px}
-.marca b{font-family:"Parisienne",cursive;font-weight:400;font-size:30px;line-height:1}
-.idiomas{position:absolute;top:16px;right:12px;z-index:3;display:flex;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);border-radius:20px;padding:3px}
-.idiomas button{font:inherit;font-weight:600;font-size:13px;background:none;border:0;color:#fff;padding:4px 10px;border-radius:16px;cursor:pointer}
+.demo{background:var(--ardosia);color:#d9d2c4;font-size:13px;text-align:center;padding:7px 16px}
+
+header{position:absolute;top:34px;left:0;right:0;z-index:20;display:flex;align-items:center;gap:28px;padding:20px 5vw;color:#fff}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.marca svg{width:44px;height:44px;flex:none}
+.marca b{display:block;font-family:"Parisienne",cursive;font-weight:400;font-size:38px;line-height:.8}
+.marca small{display:block;font-size:12px;letter-spacing:.08em;opacity:.85;margin-top:4px}
+nav{display:flex;gap:28px;margin-left:auto;font-size:16px;font-weight:600}
+nav a{text-decoration:none}
+nav a:hover{color:var(--mostarda)}
+.idiomas{display:flex;gap:2px;border:1px solid rgba(255,255,255,.5);border-radius:30px;padding:3px}
+.idiomas button{font:inherit;font-weight:600;font-size:13px;background:none;border:0;padding:5px 10px;border-radius:30px;cursor:pointer;color:#fff}
 .idiomas button[aria-pressed="true"]{background:#fff;color:var(--ardosia)}
-.topo{position:absolute;left:0;right:0;bottom:24px;z-index:3;padding:0 22px}
-.selo-cn{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.55);border-radius:40px;padding:5px 12px 5px 6px;font-size:12.5px;font-weight:600;background:rgba(0,0,0,.25)}
-.selo-cn i{font-style:normal;width:24px;height:24px;border-radius:50%;background:#1F5FA8;display:grid;place-items:center;font-family:"Fraunces",serif;font-size:11px}
-h1{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:44px;line-height:1.02;margin-top:14px}
-h1 em{color:var(--mostarda)}
-.sub{font-size:16px;opacity:.93;margin-top:10px;max-width:32ch}
-.info{display:grid;grid-template-columns:repeat(3,1fr);background:var(--salvia);color:#fff;text-align:center}
-.info div{padding:13px 6px;border-right:1px solid rgba(255,255,255,.25)}
-.info div:last-child{border:0}
-.info b{display:block;font-family:"Fraunces",serif;font-weight:500;font-size:22px;line-height:1.1}
-.info span{display:block;font-size:12.5px;opacity:.95;margin-top:3px;line-height:1.25}
-.miolo{padding:18px 18px 30px}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;font:inherit;font-weight:600;font-size:17px;border-radius:40px;padding:15px 20px;cursor:pointer;border:0;background:var(--ardosia);color:#fff}
-.btn svg{width:21px;height:21px;fill:currentColor}
-.reserva{background:#fff;border:1px solid var(--palha);border-radius:22px;padding:20px;margin-top:14px}
-.reserva h2{font-family:"Fraunces",serif;font-weight:500;font-size:28px;line-height:1.05}
-.reserva h2 em{color:var(--cacau)}
-.reserva .dica{font-size:14px;color:var(--cinza);margin:8px 0 14px}
-.campos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.campos .full{grid-column:1/-1}
-label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600}
-input,select{font:inherit;font-weight:400;font-size:16px;padding:10px 11px;border:1px solid var(--palha);border-radius:12px;background:var(--cal);color:var(--tinta);width:100%}
-#erro{color:#a3351c;font-size:14px;min-height:1em;margin:8px 0 6px;font-weight:600}
-.reserva .btn{background:var(--cacau)}
-.titulo{font-family:"Fraunces",serif;font-weight:500;font-size:26px;margin:32px 4px 12px;line-height:1}
-.titulo em{color:var(--cacau)}
-.tile{position:relative;display:block;border-radius:20px;overflow:hidden;color:#fff;background:var(--ardosia)}
-.tile img{position:absolute;inset:0}
-.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,22,20,0) 38%,rgba(25,22,20,.88))}
-.tile .t{position:absolute;left:18px;right:18px;bottom:16px;z-index:2}
-.tile b{display:block;font-family:"Fraunces",serif;font-weight:500;font-size:26px;line-height:1.05}
-.tile small{display:block;font-size:14.5px;opacity:.93;margin-top:5px}
-.tile .cta{display:inline-block;margin-top:10px;font-weight:600;font-size:14px;background:var(--mostarda);color:var(--ardosia);border-radius:30px;padding:6px 14px}
-.grande{height:330px}
-.duplo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
-.duplo .tile{height:240px}
-.duplo .tile b{font-size:21px}
-.largo{height:190px;margin-top:10px}
-.largo::after{background:linear-gradient(90deg,rgba(25,22,20,.86),rgba(25,22,20,.1))}
-.largo .t{top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-.links{display:flex;flex-direction:column;gap:10px}
-.links a{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--palha);border-radius:18px;padding:11px 14px}
-.links .ic{flex:none;width:44px;height:44px;border-radius:50%;background:var(--salvia);display:grid;place-items:center}
-.links a.destaque .ic{background:var(--cacau)}
-.links .ic svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.links b{display:block;font-weight:600;font-size:16.5px;line-height:1.2}
-.links small{display:block;font-size:14px;color:var(--cinza)}
-footer{text-align:center;font-size:14px;color:#bdb6aa;background:#1E2127;padding:26px 20px 34px}
-footer b{display:block;font-family:"Parisienne",cursive;font-weight:400;font-size:34px;color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:inherit;font-weight:600;font-size:16px;text-decoration:none;border-radius:40px;padding:14px 28px;cursor:pointer;border:0;background:var(--mostarda);color:var(--ardosia)}
+.btn:hover{filter:brightness(1.05)}
+.btn.vidro{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.6);backdrop-filter:blur(6px)}
+.btn.escuro{background:var(--ardosia);color:#fff}
+
+.hero{position:relative;height:100vh;min-height:760px;display:grid;grid-template-columns:repeat(3,1fr);color:#fff;background:var(--ardosia);overflow:hidden}
+.hero>img{position:relative}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,22,20,.6) 0%,rgba(25,22,20,.1) 28%,rgba(25,22,20,.25) 55%,rgba(25,22,20,.9) 100%)}
+.hero .txt{position:absolute;left:5vw;right:5vw;bottom:80px;z-index:2;max-width:900px}
+.selo-cn{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.55);border-radius:40px;padding:7px 16px 7px 8px;font-size:14px;font-weight:600;background:rgba(0,0,0,.25);backdrop-filter:blur(4px)}
+.selo-cn i{font-style:normal;width:30px;height:30px;border-radius:50%;background:#1F5FA8;display:grid;place-items:center;font-family:"Fraunces",serif;font-size:13px}
+.hero h1{font-size:clamp(56px,6.6vw,112px);margin:22px 0 0;max-width:12ch}
+.hero h1 em{color:var(--mostarda)}
+.hero p{font-size:21px;max-width:46ch;margin:20px 0 30px;color:rgba(255,255,255,.93)}
+.hero .acoes{display:flex;gap:12px;flex-wrap:wrap}
+
+.faixa-info{display:grid;grid-template-columns:repeat(4,1fr);background:var(--salvia);color:#fff}
+.faixa-info div{padding:26px 2.4vw;border-right:1px solid rgba(255,255,255,.25)}
+.faixa-info div:first-child{padding-left:5vw}
+.faixa-info div:last-child{border:0}
+.faixa-info b{display:block;font-family:"Fraunces",serif;font-weight:500;font-size:28px;line-height:1.1}
+.faixa-info span{font-size:15px;opacity:.95}
+
+section{padding:120px 5vw;position:relative}
+h2{font-size:clamp(42px,4.4vw,70px);max-width:15ch}
+h2 em{color:var(--cacau)}
+.lead{font-size:20px;max-width:52ch;margin-top:22px;color:var(--cinza)}
+
+.historia{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.historia .fotos{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;height:620px}
+.historia figure{position:relative;border-radius:14px;overflow:hidden}
+.historia figure:last-child{margin-top:90px}
+.historia figcaption{position:absolute;left:16px;bottom:14px;color:#fff;font-weight:600;font-size:15px;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.historia blockquote{margin-top:34px;padding-left:22px;border-left:3px solid var(--mostarda);font-family:"Fraunces",serif;font-style:italic;font-size:23px;line-height:1.4;color:var(--cacau)}
+.historia cite{display:block;font-family:"Work Sans",sans-serif;font-style:normal;font-size:15px;color:var(--cinza);margin-top:10px}
+
+#menu{background:var(--palha)}
+.menu-topo{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.pratos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.prato{background:var(--cal);border-radius:16px;overflow:hidden}
+.prato .foto{height:330px}
+.prato div:last-child{padding:18px 20px 22px}
+.prato h3{font-size:23px}
+.prato p{font-size:15.5px;color:var(--cinza);margin-top:6px;line-height:1.5}
+.nota{margin-top:30px;font-size:16px;color:var(--cacau);font-weight:600}
+
+.noite{display:grid;grid-template-columns:.9fr 1.1fr;background:var(--ardosia);color:#fff;padding:0}
+.noite .texto{padding:120px 5vw;display:flex;flex-direction:column;justify-content:center}
+.noite h2 em{color:var(--mostarda)}
+.noite .lead{color:rgba(255,255,255,.85)}
+.noite .fotos{display:grid;grid-template-columns:1fr 1fr;min-height:760px}
+.bar{list-style:none;margin-top:34px;display:flex;flex-direction:column;gap:14px}
+.bar li{display:flex;gap:16px;align-items:center}
+.bar img{width:72px;height:72px;border-radius:50%;flex:none}
+.bar b{display:block;font-family:"Fraunces",serif;font-weight:500;font-size:21px}
+.bar span{font-size:15.5px;color:rgba(255,255,255,.78)}
+
+#reservar{display:grid;grid-template-columns:1fr 1.05fr;gap:6vw;align-items:center;color:#fff;overflow:hidden;background:var(--ardosia)}
+#reservar>img{position:absolute;inset:0}
+#reservar::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(25,22,20,.9),rgba(25,22,20,.55))}
+#reservar>*:not(img){position:relative;z-index:2}
+#reservar h2 em{color:var(--mostarda)}
+#reservar .lead{color:rgba(255,255,255,.9)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--cal);color:var(--tinta);padding:34px;border-radius:18px}
+label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600}
+input,select{font:inherit;font-weight:400;font-size:17px;padding:12px;border:1px solid #d9cfbf;border-radius:10px;background:#fff;color:var(--tinta)}
+form .full{grid-column:span 2}
+form .btn{width:100%;background:var(--cacau);color:#fff}
+#erro{color:#a3351c;font-size:14px;min-height:1em}
+footer{background:#1E2127;color:#bdb6aa;padding:44px 5vw 60px;display:flex;gap:56px;flex-wrap:wrap;align-items:center;font-size:16px}
+footer b{display:block;color:#fff;font-weight:600}
+footer .marca b{font-size:40px;color:#fff}
+#fixo{position:fixed;right:22px;bottom:22px;z-index:30;opacity:0;pointer-events:none;transition:opacity .3s;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+#fixo.on{opacity:1;pointer-events:auto}
+@media (max-width:900px){
+ nav{display:none}
+ .hero{grid-template-columns:1fr}.hero>img:not(:first-child){display:none}
+ .faixa-info{grid-template-columns:1fr 1fr}
+ .historia,#reservar,.noite{grid-template-columns:1fr}
+ .pratos{grid-template-columns:1fr 1fr}
+ .prato .foto{height:220px}
+ section{padding:84px 6vw}
+ form{grid-template-columns:1fr}form .full{grid-column:auto}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#fixo{transition:none}}
 </style>
 </head>
 <body>
-<div class="col">
-<div class="demo" data-i="demo">Demonstração de proposta – não é a página oficial da Casinha Preá.</div>
+<div class="demo" data-i="demo">Demonstração de proposta – não é o site oficial da Casinha Preá. Fotos públicas do Google Maps.</div>
 
-<header class="capa">
-  <img data-ig="c33" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T5LMjlthFp8mC3dgfZuURfXVNGqaaGIf3et16FEA2RECdBQknC1I1bR_tT2fnq2WBens0t1-OmhzJBD7F8UAugqBh_QFVhlE6SdgEf1tkvjRYeB-YR5iIdbJT3h6Gg9afVz5k=w1600" alt="Fachada da Casinha à noite com luzes no jardim">
-  <span class="marca"><svg viewBox="0 0 44 44" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22L19 11l13 11"/><path d="M9 20v15h20V20"/><path d="M15 26h8v4h-8z"/><path d="M15 15v-4h3"/><path d="M36 35V16"/><path d="M36 17c-3-1-5 0-7 2M36 17c3-1 5 0 6 2M36 17c-1-3 0-5 2-6M36 17c-2-2-4-2-6-1"/><circle cx="27" cy="8" r="2"/></svg><b>Casinha</b></span>
+<header>
+  <a class="marca" href="#topo" aria-label="Casinha Preá"><svg viewBox="0 0 44 44" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22L19 11l13 11"/><path d="M9 20v15h20V20"/><path d="M15 26h8v4h-8z"/><path d="M15 15v-4h3"/><path d="M36 35V16"/><path d="M36 17c-3-1-5 0-7 2M36 17c3-1 5 0 6 2M36 17c-1-3 0-5 2-6M36 17c-2-2-4-2-6-1"/><circle cx="27" cy="8" r="2"/></svg><span><b>Casinha</b><small data-i="sub">Culinária afetiva · Preá</small></span></a>
+  <nav>
+    <a href="#historia" data-i="n1">A casa</a>
+    <a href="#menu" data-i="n2">Menu</a>
+    <a href="#noite" data-i="n3">Bar</a>
+    <a href="#reservar" data-i="n4">Reservas</a>
+  </nav>
   <div class="idiomas" role="group" aria-label="Idioma">
     <button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button><button data-l="es" aria-pressed="false">ES</button>
   </div>
-  <div class="topo">
-    <span class="selo-cn"><i>CN</i><span data-i="cn">Condé Nast Traveller · Best Places to Go 2027</span></span>
-    <h1><span data-i="h1a">Culinária afetiva</span> <em data-i="h1b">no Preá</em></h1>
-    <p class="sub" data-i="sub">Aconchego, comida feita com carinho e bons drinks.</p>
-  </div>
+  <a class="btn" href="#reservar" data-i="b0">Reservar mesa</a>
 </header>
 
-<div class="info">
-  <div><b>4,9</b><span data-i="g1">no Google</span></div>
-  <div><b data-i="g2b">Ter–Dom</b><span data-i="g2">18h às 22h</span></div>
-  <div><b>2027</b><span>Condé Nast Traveller</span></div>
-</div>
-
-<div class="miolo">
-  <a class="btn" id="zap" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.8 11.9 11.9 0 004.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 001.8-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span data-i="zap">Falar no WhatsApp</span></a>
-
-  <form class="reserva" id="form" novalidate>
-    <h2><span data-i="rt1">Reserve</span> <em data-i="rt2">sua mesa</em></h2>
-    <p class="dica" data-i="rd">A mensagem vai pronta para o WhatsApp da Casinha.</p>
-    <div class="campos">
-      <label><span data-i="l1">Dia</span><input type="date" id="dia"></label>
-      <label><span data-i="l2">Horário</span><select id="hora"><option>18:00</option><option>18:30</option><option selected>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option></select></label>
-      <label><span data-i="l3">Pessoas</span><select id="pes"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option data-i="o7">7 ou mais</option></select></label>
-      <label><span data-i="l4">Ocasião</span><select id="oca"><option data-i="c0">Jantar</option><option data-i="c1">Aniversário</option><option data-i="c2">Jantar romântico</option><option data-i="c3">Comemoração</option></select></label>
+<main id="topo">
+<div class="hero">
+  <img data-ig="c33" style="object-position:50% 80%" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T5LMjlthFp8mC3dgfZuURfXVNGqaaGIf3et16FEA2RECdBQknC1I1bR_tT2fnq2WBens0t1-OmhzJBD7F8UAugqBh_QFVhlE6SdgEf1tkvjRYeB-YR5iIdbJT3h6Gg9afVz5k=w1600" alt="Fachada da Casinha à noite, com luzes e mesas na areia">
+  <img data-ig="c3" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R8S8E_-7gaj2pzGYLAvR7uU2Zz4fxj0L4ezvcwclJqltGSI9PlE-wyHQj1KjVxnad9hNIH2wtipLwGbIPK2Z1XREXpZ3-1SHbNYSn-u0D8k15n6AUAtUYcKk0rBXm02kHkvNWPtUePkxs=w1600" alt="Polvo grelhado">
+  <img data-ig="c34" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SkYyKYENd_Hym1w_5fQ1pPE-p8fND2zUz2GX4fMA4orz4QlqwHkI0hbxE-JSXH8BeAFa8coErpK5vG1V5zcBIfg1Lih8wZnT_jb3xgX9bVQWk7WqRDWb-a12NniDyH0y5JBy9p=w1600" alt="Bar com o nome Casinha na parede e luminárias de palha">
+  <div class="txt">
+    <span class="selo-cn"><i>CN</i><span data-i="cn">Condé Nast Traveller · Best Places to Go 2027</span></span>
+    <h1><span data-i="h1a">Culinária afetiva</span> <em data-i="h1b">no Preá</em></h1>
+    <p data-i="hp">Um restaurante com aconchego, comida feita com carinho e bons drinks. De terça a domingo, das 18h às 22h.</p>
+    <div class="acoes">
+      <a class="btn" href="#reservar" data-i="hb1">Reservar mesa</a>
+      <a class="btn vidro" href="#menu" data-i="hb2">Ver o menu</a>
     </div>
-    <p id="erro" role="alert"></p>
-    <button class="btn" type="submit" data-i="fb">Enviar pelo WhatsApp</button>
-  </form>
-
-  <p class="titulo"><span data-i="tc">A Casinha</span></p>
-  <a class="tile grande" id="cardapio" href="#" target="_blank" rel="noopener"><img data-ig="c38" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RNHD7upnYSnOhF_StHZsbPl1U95ueo4McsIzpdxMnubbtBuGvX0ZHk2TLzsqdIRVu6QjGnwYK__AHIrm64r4LPq0hiszSAtElbztwMcb_yGU4JpG30n0EsG3xpeyVDFz_Lwrc=w1600" alt=""><span class="t"><b data-i="t1">O menu</b><small data-i="t1s">Ceviche nikkei, polvo, risoto de abóbora e sobremesas. Toque para receber o menu completo.</small></span></a>
-  <div class="duplo">
-    <a class="tile" href="site/"><img data-ig="c46" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QPqK7iuTnOK7Qnou6JI6hQpZUVm-PVhKXTptQUjjRbU1PVQfh4RJQRF45e3V7o5-JUoMBJ5p3ZG45MJitR1kIFM-in_J90EDbZ4hXIdPDz-qeHHaSlV4lrUbBdYscyO1BbYfCNsR_1GLjo=w1600" alt="Drink da casa" style="object-position:40% 30%"><span class="t"><b data-i="t2">Nosso bar</b><small data-i="t2s">Drinks da casa e cachaças</small></span></a>
-    <a class="tile" href="site/"><img data-ig="c37" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ToHDcOVQcxOx39rCkH84LcRmXumkJ2gPrBcknAAVap-T8qeg99g-aDEKEoLKp_wrO-jQ-bpdDwEYgfeYTbZMXoLV5o0RCLaQvI_DLSKzaxp_1oItrx3wXfdjxUHQnXoOIahZHLBj0rSQd_=w1600" alt=""><span class="t"><b data-i="t3">A casa</b><small data-i="t3s">De bistrô de oito mesas a referência no Preá</small></span></a>
   </div>
-  <a class="tile largo" href="https://www.google.com/maps/search/?api=1&amp;query=Casinha+Pre%C3%A1+Cruz+CE" target="_blank" rel="noopener"><img data-ig="c28" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SZb-b4vbnvqkQ5dAG86k9_gElcKMqv0Kg1wOlPdxxil6xLcHGtDuSpspdqlbWR-WzXxeZvsRrG74QqKScvcwME2WUDFpvm4f11ayfwoDJuBQcf5ex31X34NxNRy_48EdeKeg88J2ct2Sr3=w1600" alt="" style="object-position:50% 60%"><span class="t"><b data-i="t4">Como chegar</b><small data-i="t4s">Rua Leopoldo Martins – Praia do Preá</small><span class="cta" data-i="t4c">Abrir no mapa</span></span></a>
-
-  <p class="titulo" data-i="tl">Links</p>
-  <nav class="links">
-    <a class="destaque" href="site/"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg></span><span><b data-i="a1">Site oficial</b><small data-i="a1s">Menu, história e reservas</small></span></a>
-    <a href="https://www.instagram.com/casinha.prea/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></span><span><b>Instagram</b><small>@casinha.prea</small></span></a>
-    <a href="https://www.cntraveller.com/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><span><b>Condé Nast Traveller</b><small data-i="a3s">Best Places to Go 2027</small></span></a>
-  </nav>
 </div>
+
+<div class="faixa-info">
+  <div><b>4,9</b><span data-i="g1">no Google, 156 avaliações</span></div>
+  <div><b>2027</b><span data-i="g2">na lista Best Places to Go da Condé Nast Traveller</span></div>
+  <div><b data-i="g3b">Ter–Dom</b><span data-i="g3">das 18h às 22h</span></div>
+  <div><b data-i="g4b">Preá</b><span data-i="g4">Rua Leopoldo Martins</span></div>
+</div>
+
+<section id="historia" class="historia">
+  <div>
+    <h2><span data-i="ht1">Era para ser um bistrô</span> <em data-i="ht2">de oito mesas</em></h2>
+    <p class="lead" data-i="hp1">A Casinha nasceu do sonho de Marcelo Costa: um pequeno bistrô no Preá. Hoje é referência gastronômica na vila e recebe moradores, viajantes e gente do mundo inteiro.</p>
+    <p class="lead" data-i="hp2">Na cozinha, ingredientes de produtores locais e receitas que lembram casa. No salão, uma equipe que está junto desde o começo.</p>
+    <blockquote><span data-i="q">“Um orgulho imenso levar um pedacinho do Ceará, da nossa cultura e da experiência Casinha para o mundo.”</span><cite data-i="qc">Casinha Preá, sobre a Condé Nast Traveller</cite></blockquote>
+  </div>
+  <div class="fotos">
+    <figure><img data-ig="c37" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ToHDcOVQcxOx39rCkH84LcRmXumkJ2gPrBcknAAVap-T8qeg99g-aDEKEoLKp_wrO-jQ-bpdDwEYgfeYTbZMXoLV5o0RCLaQvI_DLSKzaxp_1oItrx3wXfdjxUHQnXoOIahZHLBj0rSQd_=w1600" alt="Salão com luminárias de palha e o bar ao fundo"><figcaption data-i="hf1">O salão</figcaption></figure>
+    <figure><img data-ig="c28" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SZb-b4vbnvqkQ5dAG86k9_gElcKMqv0Kg1wOlPdxxil6xLcHGtDuSpspdqlbWR-WzXxeZvsRrG74QqKScvcwME2WUDFpvm4f11ayfwoDJuBQcf5ex31X34NxNRy_48EdeKeg88J2ct2Sr3=w1600" alt="Porta de entrada iluminada com o nome Casinha"><figcaption data-i="hf2">A porta de casa</figcaption></figure>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="menu-topo">
+    <h2><span data-i="mt1">Do nosso menu</span> <em data-i="mt2">para a sua mesa</em></h2>
+    <a class="btn escuro" id="cardapio" href="#" target="_blank" rel="noopener" data-i="mb">Receber o menu completo</a>
+  </div>
+  <div class="pratos">
+    <article class="prato"><div class="foto"><img data-ig="c7" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SOxRJsSR5q42IXRzxwP0zf9hpEESFyBSRuGi4EZgfg6rkGd3kHFnfR_AfgHNMji9SORarj3wawmHx-z-Wy9w8yyR-lojYYuXLkh5AlQDOzRj9jWAZpQBmg9UM6kOtO4bNJbWxtY8FlsILm=w1600" alt="Camarões com risoto" style="object-position:50% 0%"></div><div><h3 data-i="p1">Frutos do mar</h3><p data-i="p1s">Polvo, lula e camarão, novidade no menu.</p></div></article>
+    <article class="prato"><div class="foto"><img data-ig="c38" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RNHD7upnYSnOhF_StHZsbPl1U95ueo4McsIzpdxMnubbtBuGvX0ZHk2TLzsqdIRVu6QjGnwYK__AHIrm64r4LPq0hiszSAtElbztwMcb_yGU4JpG30n0EsG3xpeyVDFz_Lwrc=w1600" alt="Ceviche nikkei com polvo e cebola roxa"></div><div><h3 data-i="p2">Ceviche Nikkei</h3><p data-i="p2s">A novidade do menu.</p></div></article>
+    <article class="prato"><div class="foto"><img data-ig="c14" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TWNDFlAnMoPL8vYn5Fe9MQimlkALQarJHAprPNk4olkJmDieeUpqS4WZyJQHgZhYJ-2bzcp5eH9hLOH99250Kg2lc8fQsWzlL7JdC4uFj5LNG30oBXWTTdLSVujZ-mgKZfxC1jZsUMDXfe=w1600" alt="Risoto da casa"></div><div><h3 data-i="p3">Risoto de abóbora</h3><p data-i="p3s">Abóbora no ponto e cogumelos salteados.</p></div></article>
+    <article class="prato"><div class="foto"><img data-ig="c30" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SkX1mz5G_yxe3NJyoZobKRD5McJEfEidJ-jxhcxuEGlYIKY_8QdKzqiqE4i8BP67xviBXVkVWGvqzavJw5W2daiNTLcUBqWW8NaWRD5YlLjyQHClBb8vstgVV_RTqTzE_KFyEmq44wvG_W=w1600" alt="Torta com sorvete"></div><div><h3 data-i="p4">Sobremesas</h3><p data-i="p4s">Para fechar a noite com doçura.</p></div></article>
+  </div>
+  <p class="nota" data-i="mn">Peça o menu completo pelo WhatsApp e já reserve a sua mesa.</p>
+</section>
+
+<section id="noite" class="noite">
+  <div class="texto">
+    <h2><span data-i="nt1">Quando o sol se põe,</span> <em data-i="nt2">a Casinha acende</em></h2>
+    <p class="lead" data-i="np">Luzes no jardim, mesas na areia e um bar que faz parte da noite. Para chegar depois do pôr do sol e ficar sem pressa.</p>
+    <ul class="bar">
+      <li><img data-ig="c18" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SAQUdsJsHashgDI1TWUa1dB_araKzuHafFVYD_WB9M1ydi64ttl8AwxU9jIbiGpzQ_17XTTWZLm3f92skUk4C4L4VMdIJ5ForfykJZoGGF8BbkyFYwi3JI2fxn-DWnL7OU002Ujg=w1600" alt=""><div><b data-i="b1">Drinks da casa</b><span data-i="b1s">Autorais, com frutas e ervas</span></div></li>
+      <li><img data-ig="c26" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q1_SMJjO0KYdM4zG8DTBKrvdfZqRLCnPJ_el7t8XVpdPPBZeRsOEXRlgriYaysBfB2CofSRAnhYh-EFyq4MuBD0mbs1K3ixc1RwRLvb0X1FgNyQyNnGN3U8UiGia-Yc-szQ-v_cQ=w1600" alt=""><div><b data-i="b2">Cachaças</b><span data-i="b2s">E drinks novos a cada temporada</span></div></li>
+    </ul>
+  </div>
+  <div class="fotos">
+    <img data-ig="c36" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rrtz23WF_8R6NLlmirqNzWE6W8xTxwskvo72ctG6276Ytj-cZxve3msl-BkCSGSmF2Jdh3emiGqVi0MTd6Hrt92oEhtk9Xn5ZZ3n8ws5AqNFpv-cYKE42jRYagjMkbh4KnK6jHH1B1Vbap=w1600" alt="Salão com mesas postas e quadros na parede">
+    <img data-ig="c46" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QPqK7iuTnOK7Qnou6JI6hQpZUVm-PVhKXTptQUjjRbU1PVQfh4RJQRF45e3V7o5-JUoMBJ5p3ZG45MJitR1kIFM-in_J90EDbZ4hXIdPDz-qeHHaSlV4lrUbBdYscyO1BbYfCNsR_1GLjo=w1600" alt="Drink da casa">
+  </div>
+</section>
+
+<section id="reservar">
+  <img data-ig="c5" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TpDTQvRTw_sWe-ssG0i6Ja8j0-LQjPAbTldmnjn41W8EnjZU87tO3xnuh-hg1MfHnPhqq4XdLVZj7Rah5O0zsM6m1hBWBQ9NRyaItl8Ttay1n23SxiJH-OTOlnHLW5Wid3pznFWM6DHm_H=w1600" alt="Salão com mesas e quadros">
+  <div>
+    <h2><span data-i="rt1">Reserve</span> <em data-i="rt2">sua mesa</em></h2>
+    <p class="lead" data-i="rp">Escolha o dia, o horário e quantas pessoas. Se for uma data especial, conte para a gente. A mensagem vai pronta para o WhatsApp da Casinha.</p>
+  </div>
+  <form id="form" novalidate>
+    <label><span data-i="l1">Dia</span><input type="date" id="dia"></label>
+    <label><span data-i="l2">Horário</span><select id="hora"><option>18:00</option><option>18:30</option><option selected>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option></select></label>
+    <label><span data-i="l3">Pessoas</span><select id="pes"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option data-i="o7">7 ou mais</option></select></label>
+    <label><span data-i="l4">Ocasião</span><select id="oca"><option data-i="c0">Jantar</option><option data-i="c1">Aniversário</option><option data-i="c2">Jantar romântico</option><option data-i="c3">Comemoração</option></select></label>
+    <p id="erro" class="full" role="alert"></p>
+    <button class="btn full" type="submit" data-i="fb">Enviar pelo WhatsApp</button>
+  </form>
+</section>
+</main>
 
 <footer>
-  <b>Casinha</b>
-  <p data-i="fe">Rua Leopoldo Martins – Praia do Preá, Cruz – CE · terça a domingo, 18h às 22h</p>
-  <p>WhatsApp +55 88 99986-4645</p>
+  <a class="marca" href="#topo"><b>Casinha</b></a>
+  <div><b data-i="fl">Onde</b><span data-i="fe">Rua Leopoldo Martins – Praia do Preá, Cruz – CE</span></div>
+  <div><b data-i="fhb">Horário</b><span data-i="fh">Terça a domingo, 18h às 22h</span></div>
+  <div><b>Instagram</b>@casinha.prea</div>
+  <div><b>WhatsApp</b>+55 88 99986-4645</div>
 </footer>
-</div>
+
+<a id="fixo" class="btn" href="#reservar" data-i="b0">Reservar mesa</a>
 
 <script>
 const T={
-en:{demo:"Proposal demo – not Casinha Preá's official page.",cn:"Condé Nast Traveller · Best Places to Go 2027",h1a:"Comfort cooking",h1b:"in Preá",sub:"A cosy place, food made with care and good drinks.",g1:"on Google",g2b:"Tue–Sun",g2:"6pm to 10pm",zap:"Chat on WhatsApp",rt1:"Book",rt2:"your table",rd:"The message goes ready to Casinha's WhatsApp.",l1:"Day",l2:"Time",l3:"People",l4:"Occasion",o7:"7 or more",c0:"Dinner",c1:"Birthday",c2:"Romantic dinner",c3:"Celebration",fb:"Send on WhatsApp",tc:"Casinha",t1:"The menu",t1s:"Nikkei ceviche, octopus, pumpkin risotto and desserts. Tap to get the full menu.",t2:"Our bar",t2s:"House cocktails and cachaças",t3:"The house",t3s:"From an eight-table bistro to a Preá favourite",t4:"Getting here",t4s:"Rua Leopoldo Martins – Preá beach",t4c:"Open in maps",tl:"Links",a1:"Official website",a1s:"Menu, story and bookings",a3s:"Best Places to Go 2027",fe:"Rua Leopoldo Martins – Preá beach, Cruz – CE · Tuesday to Sunday, 6pm to 10pm",e1:"Choose the day of your booking.",msg0:"Hi! I'd like information about Casinha.",msgc:"Hi! Could you send me Casinha's full menu?",msg:"Hi! I'd like to book a table at Casinha on {d} at {h}, {p} people. Occasion: {o}."},
-es:{demo:"Demostración de propuesta – no es la página oficial de Casinha Preá.",cn:"Condé Nast Traveller · Best Places to Go 2027",h1a:"Cocina afectiva",h1b:"en el Preá",sub:"Un lugar acogedor, comida hecha con cariño y buenos tragos.",g1:"en Google",g2b:"Mar–Dom",g2:"18 a 22 h",zap:"Hablar por WhatsApp",rt1:"Reserva",rt2:"tu mesa",rd:"El mensaje va listo al WhatsApp de la Casinha.",l1:"Día",l2:"Hora",l3:"Personas",l4:"Ocasión",o7:"7 o más",c0:"Cena",c1:"Cumpleaños",c2:"Cena romántica",c3:"Celebración",fb:"Enviar por WhatsApp",tc:"La Casinha",t1:"El menú",t1s:"Ceviche nikkei, pulpo, risotto de calabaza y postres. Toca para recibir el menú completo.",t2:"Nuestro bar",t2s:"Tragos de la casa y cachazas",t3:"La casa",t3s:"De bistró de ocho mesas a referencia en el Preá",t4:"Cómo llegar",t4s:"Rua Leopoldo Martins – playa del Preá",t4c:"Abrir en el mapa",tl:"Links",a1:"Sitio oficial",a1s:"Menú, historia y reservas",a3s:"Best Places to Go 2027",fe:"Rua Leopoldo Martins – playa del Preá, Cruz – CE · martes a domingo, 18 a 22 h",e1:"Elige el día de tu reserva.",msg0:"¡Hola! Quiero información sobre la Casinha.",msgc:"¡Hola! ¿Me pueden enviar el menú completo de la Casinha?",msg:"¡Hola! Quiero reservar una mesa en la Casinha el {d} a las {h}, {p} personas. Ocasión: {o}."},
-pt:{e1:"Escolha o dia da reserva.",msg0:"Olá! Quero informações sobre a Casinha.",msgc:"Olá! Pode me mandar o menu completo da Casinha?",msg:"Olá! Quero reservar uma mesa na Casinha no dia {d} às {h}, {p} pessoas. Ocasião: {o}."}
+en:{demo:"Proposal demo – not Casinha Preá's official website. Public photos from Google Maps.",sub:"Comfort cooking · Preá",n1:"The house",n2:"Menu",n3:"Bar",n4:"Bookings",b0:"Book a table",cn:"Condé Nast Traveller · Best Places to Go 2027",h1a:"Comfort cooking",h1b:"in Preá",hp:"A cosy restaurant, food made with care and good drinks. Tuesday to Sunday, 6pm to 10pm.",hb1:"Book a table",hb2:"See the menu",g1:"on Google, 156 reviews",g2:"on Condé Nast Traveller's Best Places to Go list",g3b:"Tue–Sun",g3:"6pm to 10pm",g4b:"Preá",g4:"Rua Leopoldo Martins",ht1:"It was meant to be a bistro",ht2:"with eight tables",hp1:"Casinha was born from Marcelo Costa's dream: a small bistro in Preá. Today it's a culinary reference in the village, welcoming locals, travellers and people from all over the world.",hp2:"In the kitchen, ingredients from local producers and recipes that taste like home. In the dining room, a team that has been there since the start.",q:"“Immensely proud to take a little piece of Ceará, our culture and the Casinha experience to the world.”",qc:"Casinha Preá, on Condé Nast Traveller",hf1:"The dining room",hf2:"The front door",mt1:"From our menu",mt2:"to your table",mb:"Get the full menu",p1:"Seafood",p1s:"Octopus, squid and shrimp, new on the menu.",p2:"Nikkei ceviche",p2s:"New on the menu.",p3:"Pumpkin risotto",p3s:"Perfectly cooked pumpkin and sautéed mushrooms.",p4:"Desserts",p4s:"To end the night on a sweet note.",mn:"Ask for the full menu on WhatsApp and book your table.",nt1:"When the sun goes down,",nt2:"Casinha lights up",np:"Lights in the garden, tables on the sand and a bar that's part of the night. Come after sunset and stay as long as you like.",b1:"House cocktails",b1s:"Signature drinks with fruit and herbs",b2:"Cachaças",b2s:"And new drinks every season",rt1:"Book",rt2:"your table",rp:"Choose the day, time and number of people. If it's a special occasion, let us know. The message goes ready to Casinha's WhatsApp.",l1:"Day",l2:"Time",l3:"People",l4:"Occasion",o7:"7 or more",c0:"Dinner",c1:"Birthday",c2:"Romantic dinner",c3:"Celebration",fb:"Send on WhatsApp",fl:"Where",fe:"Rua Leopoldo Martins – Preá beach, Cruz – CE",fhb:"Hours",fh:"Tuesday to Sunday, 6pm to 10pm",e1:"Choose the day of your booking.",msg:"Hi! I'd like to book a table at Casinha on {d} at {h}, {p} people. Occasion: {o}.",msgc:"Hi! Could you send me Casinha's full menu?"},
+es:{demo:"Demostración de propuesta – no es el sitio oficial de Casinha Preá. Fotos públicas de Google Maps.",sub:"Cocina afectiva · Preá",n1:"La casa",n2:"Menú",n3:"Bar",n4:"Reservas",b0:"Reservar mesa",cn:"Condé Nast Traveller · Best Places to Go 2027",h1a:"Cocina afectiva",h1b:"en el Preá",hp:"Un restaurante acogedor, comida hecha con cariño y buenos tragos. De martes a domingo, de 18 a 22 h.",hb1:"Reservar mesa",hb2:"Ver el menú",g1:"en Google, 156 opiniones",g2:"en la lista Best Places to Go de Condé Nast Traveller",g3b:"Mar–Dom",g3:"de 18 a 22 h",g4b:"Preá",g4:"Rua Leopoldo Martins",ht1:"Iba a ser un bistró",ht2:"de ocho mesas",hp1:"Casinha nació del sueño de Marcelo Costa: un pequeño bistró en el Preá. Hoy es referencia gastronómica en el pueblo y recibe a vecinos, viajeros y gente de todo el mundo.",hp2:"En la cocina, ingredientes de productores locales y recetas que saben a casa. En el salón, un equipo que está desde el principio.",q:"“Un orgullo inmenso llevar un pedacito de Ceará, de nuestra cultura y de la experiencia Casinha al mundo.”",qc:"Casinha Preá, sobre Condé Nast Traveller",hf1:"El salón",hf2:"La puerta de casa",mt1:"De nuestro menú",mt2:"a tu mesa",mb:"Recibir el menú completo",p1:"Mariscos",p1s:"Pulpo, calamar y camarón, novedad en el menú.",p2:"Ceviche nikkei",p2s:"La novedad del menú.",p3:"Risotto de calabaza",p3s:"Calabaza en su punto y hongos salteados.",p4:"Postres",p4s:"Para cerrar la noche con dulzura.",mn:"Pide el menú completo por WhatsApp y reserva tu mesa.",nt1:"Cuando se pone el sol,",nt2:"la Casinha se enciende",np:"Luces en el jardín, mesas en la arena y un bar que es parte de la noche. Para llegar después del atardecer y quedarse sin prisa.",b1:"Tragos de la casa",b1s:"De autor, con frutas y hierbas",b2:"Cachazas",b2s:"Y tragos nuevos cada temporada",rt1:"Reserva",rt2:"tu mesa",rp:"Elige el día, la hora y cuántas personas. Si es una fecha especial, cuéntanos. El mensaje va listo al WhatsApp de la Casinha.",l1:"Día",l2:"Hora",l3:"Personas",l4:"Ocasión",o7:"7 o más",c0:"Cena",c1:"Cumpleaños",c2:"Cena romántica",c3:"Celebración",fb:"Enviar por WhatsApp",fl:"Dónde",fe:"Rua Leopoldo Martins – playa del Preá, Cruz – CE",fhb:"Horario",fh:"Martes a domingo, de 18 a 22 h",e1:"Elige el día de tu reserva.",msg:"¡Hola! Quiero reservar una mesa en la Casinha el {d} a las {h}, {p} personas. Ocasión: {o}.",msgc:"¡Hola! ¿Me pueden enviar el menú completo de la Casinha?"},
+pt:{e1:"Escolha o dia da reserva.",msg:"Olá! Quero reservar uma mesa na Casinha no dia {d} às {h}, {p} pessoas. Ocasião: {o}.",msgc:"Olá! Pode me mandar o menu completo da Casinha?"}
 };
 const WHATS="5588999864645";
 const IG=window.__IG||{};
@@ -157,7 +244,6 @@ const w=m=>"https://wa.me/"+WHATS+"?text="+encodeURIComponent(m);
 function setLang(l){lang=l;document.documentElement.lang={pt:"pt-BR",en:"en",es:"es"}[l];
   document.querySelectorAll("[data-i]").forEach(el=>{const v=T[l][el.dataset.i];if(v!==undefined)el.textContent=v;});
   document.querySelectorAll(".idiomas button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
-  document.getElementById("zap").href=w(T[l].msg0);
   document.getElementById("cardapio").href=w(T[l].msgc);
   document.getElementById("erro").textContent="";
   try{localStorage.setItem("casinha-lang",l)}catch(e){}}
@@ -172,6 +258,8 @@ document.getElementById("form").addEventListener("submit",e=>{e.preventDefault()
   const s=id=>{const x=document.getElementById(id);return x.options[x.selectedIndex].text};
   er.textContent="";
   window.open(w(T[lang].msg.replace("{d}",d.split("-").reverse().join("/")).replace("{h}",s("hora")).replace("{p}",s("pes")).replace("{o}",s("oca"))),"_blank","noopener");});
+const fx=document.getElementById("fixo"),hero=document.querySelector(".hero");
+const chk=()=>fx.classList.toggle("on",window.scrollY>hero.offsetHeight);window.addEventListener("scroll",chk,{passive:true});chk();
 </script>
 </body>
 </html>
