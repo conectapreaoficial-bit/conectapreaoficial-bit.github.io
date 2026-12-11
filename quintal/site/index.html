@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quintal do Denis – Restaurante no Preá</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/alegreya@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/alegreya@5/500-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/alegreya-sans@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/alegreya-sans@5/500.css">
+<style>
+:root{--verde:#2E4A3B;--noite:#1B2C23;--luz:#F2C46D;--linho:#F4EEE2;--coral:#E0714F;--tinta:#1E2A23;--cinza:#5E6A62}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Alegreya Sans",system-ui,sans-serif;color:var(--tinta);background:var(--linho);line-height:1.6;font-size:18px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--luz);outline-offset:3px}
+h1,h2,h3,.serif{font-family:"Alegreya",Georgia,serif;font-weight:500}
+.demo{background:var(--noite);color:var(--luz);font-size:13px;text-align:center;padding:7px 16px}
+
+header{position:absolute;top:34px;left:0;right:0;z-index:20;display:flex;align-items:center;gap:28px;padding:20px 5vw;color:var(--linho)}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.selo{width:64px;height:64px;border-radius:50%;background:var(--verde);border:1px solid rgba(244,238,226,.35);display:grid;place-items:center;flex:none}
+.selo svg{width:30px;height:34px}
+.marca b{font-family:"Alegreya",serif;font-weight:500;font-size:22px;line-height:1}
+.marca small{display:block;font-size:13px;opacity:.75;letter-spacing:.02em}
+nav{display:flex;gap:26px;margin-left:auto;font-size:16px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--luz)}
+.idiomas{display:flex;gap:2px;border:1px solid rgba(244,238,226,.35);border-radius:30px;padding:3px}
+.idiomas button{font:inherit;font-weight:500;font-size:13px;background:none;border:0;padding:5px 10px;border-radius:30px;cursor:pointer;color:var(--linho)}
+.idiomas button[aria-pressed="true"]{background:var(--linho);color:var(--verde)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:inherit;font-weight:500;font-size:17px;text-decoration:none;border-radius:40px;padding:14px 28px;cursor:pointer;border:0;background:var(--luz);color:var(--noite)}
+.btn:hover{filter:brightness(1.05)}
+.btn.linha{background:transparent;color:var(--linho);border:1px solid rgba(244,238,226,.6)}
+.btn.verde{background:var(--verde);color:var(--linho)}
+
+/* hero */
+.hero{position:relative;min-height:100vh;color:var(--linho);display:flex;align-items:flex-end;overflow:hidden;background:var(--noite)}
+.hero>img{position:absolute;inset:0;opacity:.8}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,44,35,.7),rgba(27,44,35,.1) 35%,rgba(27,44,35,.25) 55%,rgba(27,44,35,.95))}
+.varal{position:absolute;left:0;right:0;top:120px;z-index:2;width:100%;height:110px;pointer-events:none}
+.hero .txt{position:relative;z-index:3;padding:0 5vw 90px;max-width:1100px}
+.hero .quando{display:inline-flex;align-items:center;gap:10px;font-size:15px;border:1px solid rgba(244,238,226,.4);border-radius:30px;padding:6px 16px;margin-bottom:26px}
+.hero .quando i{width:8px;height:8px;border-radius:50%;background:var(--luz);box-shadow:0 0 12px var(--luz)}
+.hero h1{font-size:clamp(52px,7.4vw,118px);line-height:.95;letter-spacing:-.015em}
+.hero h1 em{color:var(--luz)}
+.hero p{font-size:21px;max-width:40ch;margin:24px 0 32px;color:#e9e2d3}
+.hero .acoes{display:flex;gap:12px;flex-wrap:wrap}
+
+.notas{background:var(--verde);color:var(--linho);display:grid;grid-template-columns:repeat(4,1fr);padding:30px 5vw;gap:20px}
+.notas b{display:block;font-family:"Alegreya",serif;font-weight:500;font-size:38px;line-height:1;color:var(--luz)}
+.notas span{font-size:15px;opacity:.9}
+
+section{padding:120px 5vw;position:relative}
+h2{font-size:clamp(40px,4.4vw,68px);line-height:1;letter-spacing:-.01em;max-width:15ch}
+h2 em{color:var(--coral)}
+.lead{font-size:20px;max-width:48ch;margin-top:22px;color:#3a463e}
+
+.historia{display:grid;grid-template-columns:.8fr 1fr;gap:6vw;align-items:center}
+.denis{position:relative;aspect-ratio:4/5;max-height:760px;border-radius:18px;overflow:hidden;color:#fff;box-shadow:0 30px 60px -30px rgba(27,44,35,.55)}
+.denis img{object-position:50% 20%}
+.denis::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(16,26,20,.9))}
+.denis figcaption{position:absolute;left:32px;right:32px;bottom:28px;z-index:2}
+.denis b{display:block;font-family:"Alegreya",serif;font-weight:500;font-size:40px;line-height:1}
+.denis span{display:block;margin-top:6px;font-size:17px;color:var(--luz)}
+.assinatura{margin-top:30px;font-family:"Alegreya",serif;font-style:italic;font-size:26px;color:var(--verde)}
+
+#pratos{background:var(--noite);color:var(--linho)}
+#pratos h2 em{color:var(--luz)}
+#pratos .lead{color:#cfc8b8}
+.cardapio{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:280px;gap:14px;margin-top:56px}
+.prato{position:relative;border-radius:16px;overflow:hidden}
+.prato.alto{grid-row:span 2}
+.prato.largo{grid-column:span 2}
+.prato figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(transparent,rgba(27,44,35,.9));font-family:"Alegreya",serif;font-size:21px}
+.nota-cardapio{margin-top:34px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;font-size:16px;color:#cfc8b8}
+
+.faixa{color:#fff;min-height:720px;display:flex;align-items:center;overflow:hidden;background:var(--noite)}
+.faixa>img{position:absolute;inset:0}
+.faixa::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(16,26,20,.9) 0%,rgba(16,26,20,.62) 45%,rgba(16,26,20,.08) 100%)}
+.faixa>div{position:relative;z-index:2;max-width:600px}
+.faixa h2{color:#fff}
+.faixa h2 em{color:var(--luz)}
+.faixa .lead{color:rgba(255,255,255,.88)}
+.mesa ul{list-style:none;margin-top:30px}
+.mesa li{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.22);font-size:18px;color:rgba(255,255,255,.92)}
+.mesa li b{font-family:"Alegreya",serif;font-weight:500;font-size:21px;color:var(--luz);min-width:130px}
+
+#eventos{justify-content:flex-end}
+#eventos::before{background:linear-gradient(270deg,rgba(16,26,20,.92) 0%,rgba(16,26,20,.65) 45%,rgba(16,26,20,.12) 100%)}
+#eventos .tipos{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+#eventos .tipos span{border:1px solid rgba(255,255,255,.5);border-radius:30px;padding:8px 18px;font-size:16px;background:rgba(255,255,255,.08);backdrop-filter:blur(4px)}
+#eventos .btn{margin-top:34px}
+
+.depo{text-align:center}
+.depo h2{margin:0 auto}
+.falas{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px;text-align:left}
+.falas blockquote{background:#fff;border-radius:16px;padding:30px;font-family:"Alegreya",serif;font-style:italic;font-size:22px;line-height:1.35}
+.falas cite{display:block;font-family:"Alegreya Sans",sans-serif;font-style:normal;font-size:15px;color:var(--cinza);margin-top:14px}
+
+#chegar{background:#EAE2D2;display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+.info div{padding:22px 0;border-bottom:1px solid rgba(46,74,59,.2)}
+.info h3{font-size:24px;color:var(--verde)}
+.info p{color:#3a463e;margin-top:4px}
+
+#reservar{background:var(--noite);color:var(--linho);display:grid;grid-template-columns:1fr 1.1fr;gap:6vw;align-items:center}
+#reservar h2 em{color:var(--luz)}
+#reservar .lead{color:#cfc8b8}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--linho);color:var(--tinta);padding:34px;border-radius:20px}
+label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:500}
+input,select{font:inherit;font-size:17px;padding:12px;border:1px solid #d8cfbd;border-radius:10px;background:#fff;color:var(--tinta)}
+form .full{grid-column:span 2}
+form .btn{width:100%}
+#erro{color:#a33;font-size:14px;min-height:1em}
+footer{background:var(--noite);color:#b9b2a2;padding:40px 5vw 60px;display:flex;gap:50px;flex-wrap:wrap;align-items:center;font-size:16px;border-top:1px solid rgba(244,238,226,.12)}
+footer b{color:var(--linho);font-weight:500;display:block}
+#fixo{position:fixed;right:22px;bottom:22px;z-index:30;opacity:0;pointer-events:none;transition:opacity .3s;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+#fixo.on{opacity:1;pointer-events:auto}
+@media (max-width:860px){
+ nav{display:none}
+ .notas,.falas{grid-template-columns:1fr 1fr}
+ .historia,#chegar,#reservar{grid-template-columns:1fr}
+ .faixa{min-height:620px}
+ .faixa::before,#eventos::before{background:rgba(16,26,20,.7)}
+ .cardapio{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+ section{padding:84px 6vw}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#fixo{transition:none}}
+</style>
+</head>
+<body>
+<div class="demo" data-i="demo">Demonstração de proposta – não é o site oficial do Quintal do Denis. Fotos públicas do Tripadvisor e do Google Maps.</div>
+
+<header>
+  <a class="marca" href="#topo" aria-label="Quintal do Denis"><span class="selo"><svg viewBox="0 0 30 34" aria-hidden="true"><path d="M15 3C8.4 3 4 8 4 14.5S8.4 26 15 26s11-5 11-11.5S21.6 3 15 3z" fill="none" stroke="#F4EEE2" stroke-width="2.4"/><path d="M17 24c2 4 5 6.5 10 7" fill="none" stroke="#F4EEE2" stroke-width="2.4" stroke-linecap="round"/><path d="M9.5 15c2-3.5 7-4.5 11-1-4 3.5-9 2.5-11 1zM20.5 14l2.5-2v4z" fill="#F4EEE2"/></svg></span><span><b>Quintal do Denis</b><small data-i="sub">Restaurante no Preá</small></span></a>
+  <nav>
+    <a href="#historia" data-i="n1">O quintal</a>
+    <a href="#pratos" data-i="n2">Pratos</a>
+    <a href="#eventos" data-i="n3">Eventos</a>
+    <a href="#chegar" data-i="n4">Como chegar</a>
+  </nav>
+  <div class="idiomas" role="group" aria-label="Idioma">
+    <button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button><button data-l="es" aria-pressed="false">ES</button>
+  </div>
+  <a class="btn" href="#reservar" data-i="b0">Reservar mesa</a>
+</header>
+
+<main id="topo">
+<div class="hero">
+  <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/6e/f0/6f/caption.jpg" alt="Mesa posta no jardim do Quintal do Denis à noite">
+  <svg class="varal" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20Q180 90 360 30T720 30T1080 30T1440 20" fill="none" stroke="rgba(244,238,226,.35)" stroke-width="1.5"/><g fill="#F2C46D"><circle cx="90" cy="48" r="5"/><circle cx="200" cy="62" r="5"/><circle cx="310" cy="40" r="5"/><circle cx="430" cy="38" r="5"/><circle cx="540" cy="60" r="5"/><circle cx="650" cy="40" r="5"/><circle cx="790" cy="38" r="5"/><circle cx="900" cy="60" r="5"/><circle cx="1010" cy="40" r="5"/><circle cx="1150" cy="38" r="5"/><circle cx="1260" cy="60" r="5"/><circle cx="1370" cy="32" r="5"/></g><g fill="#F2C46D" opacity=".25"><circle cx="90" cy="48" r="14"/><circle cx="200" cy="62" r="14"/><circle cx="310" cy="40" r="14"/><circle cx="430" cy="38" r="14"/><circle cx="540" cy="60" r="14"/><circle cx="650" cy="40" r="14"/><circle cx="790" cy="38" r="14"/><circle cx="900" cy="60" r="14"/><circle cx="1010" cy="40" r="14"/><circle cx="1150" cy="38" r="14"/><circle cx="1260" cy="60" r="14"/><circle cx="1370" cy="32" r="14"/></g></svg>
+  <div class="txt">
+    <span class="quando"><i></i><span data-i="hq">Todos os dias, das 18h às 22h30</span></span>
+    <h1><span data-i="h1a">Meu quintal é</span> <em data-i="h1b">maior que o mundo</em></h1>
+    <p data-i="hp">Frutos do mar, afeto e noites no jardim, na Praia do Preá desde 2020.</p>
+    <div class="acoes">
+      <a class="btn" href="#reservar" data-i="hb1">Reservar mesa</a>
+      <a class="btn linha" href="#pratos" data-i="hb2">Ver os pratos</a>
+    </div>
+  </div>
+</div>
+
+<div class="notas">
+  <div><b>4,7</b><span data-i="g1">Google, 324 avaliações</span></div>
+  <div><b>4,6</b><span data-i="g2">Tripadvisor, 81 avaliações</span></div>
+  <div><b>Nº 7</b><span data-i="g3">dos 47 restaurantes do Preá no Tripadvisor</span></div>
+  <div><b>44 mil</b><span data-i="g4">pessoas seguem o quintal</span></div>
+</div>
+
+<section id="historia" class="historia">
+  <figure class="denis"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RXV6kKH1TeB3RxTipxqeDhutBkXRC6c1AwaMkEUN25rV24QocP4Ue66r8v78rOG0Mzmkr2K70MSUN99a9rUEtuIc11p1rNpGZS9vC0wUmhgsWp1rfZhWr5Q-sZ5e3JKt5CsMlsU91ykRfc=w1600" data-ig="den" alt="Lagostas grelhadas servidas no Quintal"><figcaption><b>Denis Dias</b><span data-i="dn">Fundador e anfitrião do quintal</span></figcaption></figure>
+  <div>
+    <h2><span data-i="ht1">Do quintal de casa</span> <em data-i="ht2">para o Brasil</em></h2>
+    <p class="lead" data-i="hp1">Denis Dias é do Preá. Por anos serviu mesas nas pousadas e restaurantes da vila, até que, em 2020, um jantar para um amigo no quintal de casa virou o começo do restaurante.</p>
+    <p class="lead" data-i="hp2">Hoje o quintal tem varal de luzes, salão reformado com o Luciano Huck no Domingão, da TV Globo, e cozinha de frutos do mar para dividir. Nas avaliações, os clientes elogiam o atendimento e o próprio Denis.</p>
+    <p class="assinatura" data-i="ass">Gastronomia, afeto e experiências.</p>
+  </div>
+</section>
+
+<section id="pratos">
+  <h2><span data-i="pt1">Do mar do Preá</span> <em data-i="pt2">para a mesa</em></h2>
+  <p class="lead" data-i="pp">Alguns dos pratos da casa. O cardápio completo está no destaque MENU do Instagram e pode ser pedido pelo WhatsApp.</p>
+  <div class="cardapio">
+    <figure class="prato alto"><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/b7/87/61/caption.jpg" alt="Lagostas grelhadas"><figcaption data-i="c1">Lagostas na brasa</figcaption></figure>
+    <figure class="prato largo"><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/4e/91/f5/quintal-do-denis.jpg" alt="Mix de frutos do mar grelhados"><figcaption data-i="c2">Mix de frutos do mar grelhados</figcaption></figure>
+    <figure class="prato alto"><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1d/00/9c/d8/espaco-amorm.jpg" alt="Lagosta e polvo sobre massa"><figcaption data-i="c3">Lagosta e polvo</figcaption></figure>
+    <figure class="prato"><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/84/a0/7a/caption.jpg" alt="Massa com frutos do mar"><figcaption data-i="c4">Massa com frutos do mar</figcaption></figure>
+    <figure class="prato"><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/ec/7b/f6/capti_r.jpg" alt="Panela de frutos do mar com batatas"><figcaption data-i="c5">Panela do quintal</figcaption></figure>
+  </div>
+  <div class="nota-cardapio"><a class="btn" href="#reservar" data-i="pb">Pedir o cardápio</a><span data-i="pn">Pratos para dividir e drinks da casa.</span></div>
+</section>
+
+<section class="mesa faixa">
+  <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/6e/f0/6c/caption.jpg" alt="Mesas na areia do jardim, embaixo das árvores e das luminárias" style="object-position:50% 62%">
+  <div>
+    <h2><span data-i="mt1">Uma noite no</span> <em data-i="mt2">quintal</em></h2>
+    <ul>
+      <li><b data-i="m1">Ambiente</b><span data-i="m1p">Jardim com varal de luzes e salão coberto, aconchegante e romântico.</span></li>
+      <li><b data-i="m2">Família</b><span data-i="m2p">Ambiente familiar, bom para ir com crianças.</span></li>
+      <li><b data-i="m3">Horário</b><span data-i="m3p">Todos os dias, das 18h às 22h30.</span></li>
+      <li><b data-i="m4">Reserva</b><span data-i="m4p">Pelo WhatsApp da casa.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="depo">
+  <h2 data-i="dt">Quem já jantou aqui</h2>
+  <div class="falas">
+    <blockquote><span data-i="d1">“Incrível a experiência. Frutos do mar deliciosos e um atendimento perfeito.”</span><cite>Jansen S. · Tripadvisor</cite></blockquote>
+    <blockquote><span data-i="d2">“Quem vier ao Preá não deixe de visitar o Quintal do Denis. Maravilhoso!”</span><cite>Alan F. · Tripadvisor</cite></blockquote>
+    <blockquote><span data-i="d3">“Ambiente aconchegante e simpático. Comemos um peixe inteiro para duas pessoas.”</span><cite>Daniel S. · Tripadvisor</cite></blockquote>
+  </div>
+</section>
+
+<section id="eventos" class="faixa">
+  <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/6e/f0/6e/caption.jpg" alt="Música ao vivo no jardim do quintal à noite" style="object-position:50% 55%">
+  <div>
+    <h2><span data-i="et1">Noites que ficam</span> <em data-i="et2">para sempre</em></h2>
+    <p class="lead" data-i="ep">O quintal também recebe pedidos de casamento, aniversários e jantares de família e de empresa. Fale com a casa para reservar o espaço.</p>
+    <div class="tipos"><span data-i="t1">Pedido de casamento</span><span data-i="t2">Aniversário</span><span data-i="t3">Jantar privativo</span><span data-i="t4">Grupos de viagem</span></div>
+    <a class="btn" href="#reservar" data-i="eb">Planejar meu evento</a>
+  </div>
+</section>
+
+<section id="chegar">
+  <div>
+    <h2 data-i="ct">Como chegar</h2>
+    <p class="lead" data-i="cp">Na rua do Rancho do Peixe, no centrinho do Preá.</p>
+  </div>
+  <div class="info">
+    <div><h3 data-i="i1">Endereço</h3><p data-i="i1p">Av. Avelino Vasconcelos, rua do Rancho do Peixe, Preá, Cruz – CE</p></div>
+    <div><h3 data-i="i2">Horário</h3><p data-i="i2p">Todos os dias, das 18h às 22h30</p></div>
+    <div><h3 data-i="i3">Pagamento</h3><p data-i="i3p">Aceitamos cartão de crédito</p></div>
+  </div>
+</section>
+
+<section id="reservar">
+  <div>
+    <h2><span data-i="rt1">Sua mesa</span> <em data-i="rt2">no quintal</em></h2>
+    <p class="lead" data-i="rp">Escolha o dia, o horário e quantas pessoas. A mensagem vai pronta para o WhatsApp da casa.</p>
+  </div>
+  <form id="form" novalidate>
+    <label><span data-i="l1">Dia</span><input type="date" id="dia"></label>
+    <label><span data-i="l2">Horário</span><select id="hora"><option>18:00</option><option>18:30</option><option>19:00</option><option selected>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option></select></label>
+    <label><span data-i="l3">Pessoas</span><select id="pessoas"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option data-i="o7">7 ou mais</option></select></label>
+    <label><span data-i="l4">Ocasião</span><select id="ocasiao"><option data-i="x0">Jantar</option><option data-i="x1">Aniversário</option><option data-i="t1">Pedido de casamento</option><option data-i="x3">Evento privativo</option></select></label>
+    <p id="erro" class="full" role="alert"></p>
+    <button class="btn full" type="submit" data-i="fb">Reservar pelo WhatsApp</button>
+  </form>
+</section>
+</main>
+
+<footer>
+  <span class="selo" aria-hidden="true"><svg viewBox="0 0 30 34"><path d="M15 3C8.4 3 4 8 4 14.5S8.4 26 15 26s11-5 11-11.5S21.6 3 15 3z" fill="none" stroke="#F4EEE2" stroke-width="2.4"/><path d="M17 24c2 4 5 6.5 10 7" fill="none" stroke="#F4EEE2" stroke-width="2.4" stroke-linecap="round"/><path d="M9.5 15c2-3.5 7-4.5 11-1-4 3.5-9 2.5-11 1zM20.5 14l2.5-2v4z" fill="#F4EEE2"/></svg></span>
+  <div><b>Quintal do Denis</b><span data-i="fe">Preá, Cruz – CE</span></div>
+  <div><b>Instagram</b>@quintaldodenis</div>
+  <div><b>WhatsApp</b>+55 88 98860-8719</div>
+</footer>
+
+<a id="fixo" class="btn" href="#reservar" data-i="b0">Reservar mesa</a>
+
+<script>
+const T={
+en:{dn:"Founder and host of the backyard",demo:"Proposal demo – not Quintal do Denis' official website. Public photos from Tripadvisor and Google Maps.",sub:"Restaurant in Preá",n1:"The backyard",n2:"Dishes",n3:"Events",n4:"Getting here",b0:"Book a table",hq:"Every day, 6 pm to 10:30 pm",h1a:"My backyard is",h1b:"bigger than the world",hp:"Seafood, warmth and nights in the garden, on Preá beach since 2020.",hb1:"Book a table",hb2:"See the dishes",g1:"Google, 324 reviews",g2:"Tripadvisor, 81 reviews",g3:"of 47 restaurants in Preá on Tripadvisor",g4:"people follow the backyard",ht1:"From a home backyard",ht2:"to all of Brazil",hp1:"Denis Dias was born in Preá. For years he waited tables at the village's pousadas and restaurants, until in 2020 a dinner for a friend in his own backyard became the start of the restaurant.",hp2:"Today the backyard has string lights, a dining room renovated with Luciano Huck on TV Globo's Domingão, and a seafood kitchen made for sharing. In reviews, guests praise the service and Denis himself.",ass:"Food, warmth and experiences.",pt1:"From Preá's sea",pt2:"to your table",pp:"A few of the house dishes. The full menu is in the MENU highlight on Instagram and on WhatsApp.",c1:"Grilled lobsters",c2:"Mixed grilled seafood",c3:"Lobster and octopus",c4:"Seafood pasta",c5:"The backyard pot",pb:"Ask for the menu",pn:"Dishes to share and house drinks.",mt1:"A night in the",mt2:"backyard",m1:"Setting",m1p:"A garden under string lights and a covered room, cozy and romantic.",m2:"Family",m2p:"Family-friendly, great with kids.",m3:"Hours",m3p:"Every day, 6 pm to 10:30 pm.",m4:"Booking",m4p:"Through the house WhatsApp.",et1:"Nights that last",et2:"forever",ep:"The backyard also hosts proposals, birthdays, and family and company dinners. Talk to the house to reserve the space.",t1:"Marriage proposal",t2:"Birthday",t3:"Private dinner",t4:"Travel groups",eb:"Plan my event",dt:"From our guests",d1:"“An incredible experience. Delicious seafood and perfect service.”",d2:"“If you come to Preá, don't miss Quintal do Denis. Wonderful!”",d3:"“Cozy, friendly place. We had a whole fish for two.”",ct:"Getting here",cp:"On the Rancho do Peixe street, in the heart of Preá.",i1:"Address",i1p:"Av. Avelino Vasconcelos, Rancho do Peixe street, Preá, Cruz – CE",i2:"Hours",i2p:"Every day, 6 pm to 10:30 pm",i3:"Payment",i3p:"Credit cards accepted",rt1:"Your table",rt2:"in the backyard",rp:"Pick the day, the time and how many people. The message goes ready to the house WhatsApp.",l1:"Day",l2:"Time",l3:"People",l4:"Occasion",o7:"7 or more",x0:"Dinner",x1:"Birthday",x3:"Private event",fb:"Book on WhatsApp",fe:"Preá, Cruz – CE",e1:"Choose the day of your visit.",msg:"Hi! I'd like to book a table at Quintal do Denis: {d} at {h}, {p} people. Occasion: {o}."},
+es:{dn:"Fundador y anfitrión del patio",demo:"Demostración de propuesta – no es el sitio oficial de Quintal do Denis. Fotos públicas de Tripadvisor y de Google Maps.",sub:"Restaurante en el Preá",n1:"El patio",n2:"Platos",n3:"Eventos",n4:"Cómo llegar",b0:"Reservar mesa",hq:"Todos los días, de 18 a 22:30 h",h1a:"Mi patio es",h1b:"más grande que el mundo",hp:"Mariscos, cariño y noches en el jardín, en la playa del Preá desde 2020.",hb1:"Reservar mesa",hb2:"Ver los platos",g1:"Google, 324 opiniones",g2:"Tripadvisor, 81 opiniones",g3:"de 47 restaurantes del Preá en Tripadvisor",g4:"personas siguen el patio",ht1:"Del patio de casa",ht2:"para todo Brasil",hp1:"Denis Dias es del Preá. Durante años atendió mesas en las posadas y restaurantes del pueblo, hasta que en 2020 una cena para un amigo en el patio de su casa se volvió el comienzo del restaurante.",hp2:"Hoy el patio tiene guirnalda de luces, un salón renovado con Luciano Huck en el Domingão de TV Globo y una cocina de mariscos para compartir. En las opiniones, los clientes elogian la atención y al propio Denis.",ass:"Gastronomía, cariño y experiencias.",pt1:"Del mar del Preá",pt2:"a la mesa",pp:"Algunos de los platos de la casa. La carta completa está en el destacado MENU de Instagram y por WhatsApp.",c1:"Langostas a la brasa",c2:"Mariscos a la parrilla",c3:"Langosta y pulpo",c4:"Pasta con mariscos",c5:"La olla del patio",pb:"Pedir la carta",pn:"Platos para compartir y tragos de la casa.",mt1:"Una noche en el",mt2:"patio",m1:"Ambiente",m1p:"Jardín con guirnalda de luces y salón cubierto, acogedor y romántico.",m2:"Familia",m2p:"Ambiente familiar, ideal para ir con niños.",m3:"Horario",m3p:"Todos los días, de 18 a 22:30 h.",m4:"Reserva",m4p:"Por el WhatsApp de la casa.",et1:"Noches que quedan",et2:"para siempre",ep:"El patio también recibe pedidas de mano, cumpleaños y cenas de familia y de empresa. Habla con la casa para reservar el espacio.",t1:"Pedida de mano",t2:"Cumpleaños",t3:"Cena privada",t4:"Grupos de viaje",eb:"Planear mi evento",dt:"Quienes ya cenaron aquí",d1:"“Una experiencia increíble. Mariscos deliciosos y una atención perfecta.”",d2:"“Si vienes al Preá, no dejes de visitar Quintal do Denis. ¡Maravilloso!”",d3:"“Ambiente acogedor y simpático. Comimos un pescado entero para dos.”",ct:"Cómo llegar",cp:"En la calle del Rancho do Peixe, en el centro del Preá.",i1:"Dirección",i1p:"Av. Avelino Vasconcelos, calle del Rancho do Peixe, Preá, Cruz – CE",i2:"Horario",i2p:"Todos los días, de 18 a 22:30 h",i3:"Pago",i3p:"Aceptamos tarjeta de crédito",rt1:"Tu mesa",rt2:"en el patio",rp:"Elige el día, la hora y cuántas personas. El mensaje va listo al WhatsApp de la casa.",l1:"Día",l2:"Hora",l3:"Personas",l4:"Ocasión",o7:"7 o más",x0:"Cena",x1:"Cumpleaños",x3:"Evento privado",fb:"Reservar por WhatsApp",fe:"Preá, Cruz – CE",e1:"Elige el día de tu visita.",msg:"¡Hola! Quiero reservar una mesa en Quintal do Denis: {d} a las {h}, {p} personas. Ocasión: {o}."},
+pt:{e1:"Escolha o dia da sua visita.",msg:"Olá! Quero reservar uma mesa no Quintal do Denis: {d} às {h}, {p} pessoas. Ocasião: {o}."}
+};
+const WHATS="5588988608719";
+document.querySelectorAll("[data-i]").forEach(el=>{if(T.pt[el.dataset.i]===undefined)T.pt[el.dataset.i]=el.textContent;});
+let lang="pt";
+function setLang(l){lang=l;document.documentElement.lang={pt:"pt-BR",en:"en",es:"es"}[l];
+  document.querySelectorAll("[data-i]").forEach(el=>{const v=T[l][el.dataset.i];if(v!==undefined)el.textContent=v;});
+  document.querySelectorAll(".idiomas button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
+  document.getElementById("erro").textContent="";
+  try{localStorage.setItem("quintal-lang",l)}catch(e){}}
+document.querySelectorAll(".idiomas button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
+let inicial="";try{inicial=localStorage.getItem("quintal-lang")||""}catch(e){}
+if(!inicial){const n=(navigator.language||"pt").slice(0,2);inicial=n==="es"?"es":n==="pt"?"pt":"en";}
+setLang(inicial);
+document.getElementById("dia").min=new Date().toISOString().slice(0,10);
+document.getElementById("form").addEventListener("submit",e=>{e.preventDefault();
+  const d=document.getElementById("dia").value,er=document.getElementById("erro");
+  if(!d){er.textContent=T[lang].e1;return}
+  er.textContent="";
+  const s=id=>{const x=document.getElementById(id);return x.options[x.selectedIndex].text};
+  const msg=T[lang].msg.replace("{d}",d.split("-").reverse().join("/")).replace("{h}",s("hora")).replace("{p}",s("pessoas")).replace("{o}",s("ocasiao"));
+  window.open("https://wa.me/"+WHATS+"?text="+encodeURIComponent(msg),"_blank","noopener");});
+const fx=document.getElementById("fixo"),hero=document.querySelector(".hero");
+const chk=()=>fx.classList.toggle("on",window.scrollY>hero.offsetHeight);window.addEventListener("scroll",chk,{passive:true});chk();
+</script>
+</body>
+</html>
