@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cabaré Du Vento – Pousada, beach club e restaurante no Preá</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/gloock@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/700.css">
+<style>
+:root{--fundo:#FAF5EC;--tinta:#23211E;--cinza:#66615A;--escuro:#13303A;--acento:#F2913D;--acento2:#1F7A8C;--claro:#EFE6D6;--faixa:#1F7A8C;--sobre-escuro:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
+body{font-family:"Manrope",system-ui,sans-serif;color:var(--tinta);background:var(--fundo);line-height:1.62}
+h1,h2,h3,.tit{font-family:"Gloock",Georgia,serif;font-weight:400;line-height:1.04;letter-spacing:-.01em}
+.dest{font-family:"Gloock";font-style:normal;color:var(--acento2)}
+.marca-nome{font-family:"Gloock";}
+html{scroll-behavior:smooth}
+body{font-size:18px}
+.demo{background:var(--escuro);color:var(--claro);font-size:13px;text-align:center;padding:7px 16px;opacity:.95}
+header{position:absolute;top:34px;left:0;right:0;z-index:20;display:flex;align-items:center;gap:28px;padding:20px 5vw;color:#fff}
+.marca{text-decoration:none;line-height:1}
+.marca b{display:block;font-size:30px;font-weight:500}
+.marca small{display:block;font-size:12px;letter-spacing:.08em;opacity:.85;margin-top:5px}
+nav{display:flex;gap:28px;margin-left:auto;font-size:16px;font-weight:600}
+nav a{text-decoration:none}nav a:hover{color:var(--acento)}
+.idiomas{display:flex;gap:2px;border:1px solid rgba(255,255,255,.5);border-radius:30px;padding:3px}
+.idiomas button{font:inherit;font-weight:600;font-size:13px;background:none;border:0;padding:5px 10px;border-radius:30px;cursor:pointer;color:#fff}
+.idiomas button[aria-pressed="true"]{background:#fff;color:var(--escuro)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:inherit;font-weight:600;font-size:16px;text-decoration:none;border-radius:40px;padding:14px 28px;cursor:pointer;border:0;background:var(--acento);color:var(--sobre-acento,#1B1B1B)}
+.btn:hover{filter:brightness(1.06)}
+.btn.vidro{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.6);backdrop-filter:blur(6px)}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.hero{position:relative;height:100vh;min-height:760px;display:grid;grid-template-columns:repeat(1,1fr);color:#fff;background:var(--escuro);overflow:hidden}
+.hero>img{position:relative}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.15) 55%,rgba(0,0,0,0) 80%),linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,.15) 55%,rgba(0,0,0,.75) 100%)}
+.hero .txt{position:absolute;left:5vw;right:5vw;bottom:84px;z-index:2;max-width:1000px}
+.kicker{display:inline-block;font-family:"Gloock";font-style:normal;color:var(--acento);font-size:30px;margin-bottom:8px}
+.hero h1{font-size:clamp(54px,6.4vw,112px);max-width:13ch}
+.hero p{font-size:21px;max-width:46ch;margin:22px 0 32px;color:rgba(255,255,255,.93)}
+.hero .acoes{display:flex;gap:12px;flex-wrap:wrap}
+.hero .dest{color:var(--acento)}
+.faixa-info{display:grid;grid-template-columns:repeat(4,1fr);background:var(--faixa);color:#fff}
+.faixa-info div{padding:26px 2.4vw;border-right:1px solid rgba(255,255,255,.22)}
+.faixa-info div:first-child{padding-left:5vw}.faixa-info div:last-child{border:0}
+.faixa-info b{display:block;font-family:"Gloock";font-weight:400;font-size:28px;line-height:1.1}
+.faixa-info span{font-size:15px;opacity:.95}
+section{padding:120px 5vw;position:relative}
+h2{font-size:clamp(40px,4.3vw,68px);max-width:16ch}
+h2 .dest{display:inline}
+.lead{font-size:20px;max-width:52ch;margin-top:22px;color:var(--cinza)}
+.sobre{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.sobre .fotos{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;height:620px}
+.sobre figure{position:relative;border-radius:14px;overflow:hidden}
+.sobre figure:last-child{margin-top:90px}
+.sobre figcaption{position:absolute;left:16px;bottom:14px;color:#fff;font-weight:600;font-size:15px;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.sobre blockquote{margin-top:34px;padding-left:22px;border-left:3px solid var(--acento);font-family:"Gloock";font-size:22px;line-height:1.4;color:var(--acento2)}
+.sobre cite{display:block;font-family:"Manrope";font-style:normal;font-size:15px;color:var(--cinza);margin-top:10px}
+#cards{background:var(--claro)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.card{background:var(--fundo);border-radius:14px;overflow:hidden}
+.card .foto{height:330px}
+.card>div:last-child{padding:18px 20px 22px}
+.card h3{font-size:23px}
+.card p{font-size:15.5px;color:var(--cinza);margin-top:6px;line-height:1.5}
+.faixa{min-height:740px;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--escuro)}
+.faixa>img{position:absolute;inset:0}
+.faixa::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,0) 100%)}
+.faixa>div{position:relative;z-index:2;max-width:640px}
+.faixa .dest{color:var(--acento)}
+.faixa .lead{color:rgba(255,255,255,.92)}
+.faixa.dir{justify-content:flex-end}
+.faixa.dir::before{background:linear-gradient(270deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,0) 100%)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chips span{border:1px solid rgba(255,255,255,.6);border-radius:30px;padding:8px 18px;font-size:16px;background:rgba(255,255,255,.08);backdrop-filter:blur(4px)}
+.depo{background:var(--escuro);color:#fff}
+.depo .dest{color:var(--acento)}
+.falas{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.falas blockquote{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:30px;font-size:18px;line-height:1.5}
+.falas cite{display:block;font-style:normal;font-size:15px;color:var(--acento);margin-top:14px;font-weight:600}
+#reservar{display:grid;grid-template-columns:1fr 1.05fr;gap:6vw;align-items:center;color:#fff;overflow:hidden;background:var(--escuro)}
+#reservar>img{position:absolute;inset:0}
+#reservar::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.4))}
+#reservar>*:not(img){position:relative;z-index:2}
+#reservar .dest{color:var(--acento)}
+#reservar .lead{color:rgba(255,255,255,.9)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--fundo);color:var(--tinta);padding:34px;border-radius:14px}
+label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600}
+input,select{font:inherit;font-weight:400;font-size:17px;padding:12px;border:1px solid rgba(0,0,0,.15);border-radius:10px;background:#fff;color:var(--tinta)}
+form .full{grid-column:span 2}
+form .btn{width:100%}
+#erro{color:#a3351c;font-size:14px;min-height:1em}
+footer{background:var(--escuro);color:rgba(255,255,255,.72);padding:44px 5vw 60px;display:flex;gap:56px;flex-wrap:wrap;align-items:center;font-size:16px}
+footer b{display:block;color:#fff;font-weight:600}
+footer .marca b{font-size:34px}
+#fixo{position:fixed;right:22px;bottom:22px;z-index:30;opacity:0;pointer-events:none;transition:opacity .3s;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+#fixo.on{opacity:1;pointer-events:auto}
+@media (max-width:900px){nav{display:none}.hero{grid-template-columns:1fr}.hero>img:not(:first-child){display:none}.faixa-info{grid-template-columns:1fr 1fr}.sobre,#reservar,.falas{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.card .foto{height:220px}.faixa::before,.faixa.dir::before{background:rgba(0,0,0,.6)}section{padding:84px 6vw}form{grid-template-columns:1fr}form .full{grid-column:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#fixo{transition:none}}
+
+</style>
+</head>
+<body>
+<div class="demo" data-i="demo">Demonstração de proposta – não é o site oficial do Cabaré Du Vento. Fotos públicas do Booking e do Google Maps.</div>
+<header>
+ <a class="marca" href="#topo"><b class="marca-nome">Cabaré Du Vento</b><small data-i="sub">Pousada · Beach club · Restaurante</small></a>
+ <nav><a href="#sobre" data-i="n1">A pousada</a><a href="#cards" data-i="n2">Quartos</a><a href="#reveillon" data-i="n3">Réveillon</a><a href="#reservar" data-i="n4">Reservas</a></nav>
+ <div class="idiomas" role="group" aria-label="Idioma"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button><button data-l="es" aria-pressed="false">ES</button></div>
+ <a class="btn" href="#reservar" data-i="b0">Reservar</a>
+</header>
+<main id="topo">
+<div class="hero"><img data-ig="b66" src="https://cf.bstatic.com/xdata/images/hotel/max1280x900/703119196.jpg?k=3bb9528e2e6971e3f2c6bae5263173edac1947f8898cf5d13660c869e40e49d5" alt="Bar do beach club de frente para o mar" style="object-position:50% 55%">
+ <div class="txt"><span class="kicker" data-i="hk">no melhor kite point do Preá</span><h1><span data-i="h1a">Pé na areia,</span> <span class="dest" data-i="h1b">de frente pro kite</span></h1><p data-i="hp">Pousada, beach club e restaurante na beira da Praia do Preá. Quartos com ar-condicionado, café da manhã e o pôr do sol mais animado da vila.</p>
+ <div class="acoes"><a class="btn" href="#reservar" data-i="hb1">Reservar direto</a><a class="btn vidro" href="#cards" data-i="hb2">Ver os quartos</a></div></div>
+</div>
+<div class="faixa-info"><div><b>4,5</b><span data-i="g1">no Google, 1.921 avaliações</span></div><div><b>8,8</b><span data-i="g2">no Booking</span></div><div><b data-i="g3b">Pé na areia</b><span data-i="g3">a poucos passos do mar</span></div><div><b>42 mil</b><span data-i="g4">seguem no Instagram</span></div></div>
+<section id="sobre" class="sobre">
+ <div><h2><span data-i="st1">Uma pousada</span> <span class="dest" data-i="st2">dentro de um beach club</span></h2><p class="lead" data-i="sp1">Muita gente conhece o Cabaré Du Vento pelo beach club. Quem fica hospedado acorda com o mar na porta, toma café olhando os kites e termina o dia no pôr do sol, sem precisar pegar o carro.</p><p class="lead" data-i="sp2">Os quartos têm ar-condicionado, Wi-Fi e banheiro privativo, e alguns têm cozinha. Na varanda, rede; no jardim, sombra.</p></div>
+ <div class="fotos"><figure><img data-ig="b28" src="https://cf.bstatic.com/xdata/images/hotel/max1280x900/699727958.jpg?k=d0a77c8d0095868ef7506c2061e332bab40216a59d40e8fc95ccb03d19327f34" alt="Rede na varanda do quarto"><figcaption data-i="sf1">Redes na varanda</figcaption></figure><figure><img data-ig="b29" src="https://cf.bstatic.com/xdata/images/hotel/max1280x900/699728961.jpg?k=252b4863ee6fc378d8ca65a46f8d031578833e35063abcca31f63072c672a9c6" alt="Jardim da pousada"><figcaption data-i="sf2">O jardim</figcaption></figure></div>
+</section>
+<section class="faixa" id="f1"><img data-ig="i2" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TQIeBlHB_Mnp0cyrAwSNsyNc5yR25bd0at3l0SBPS5FnelLUUWiN3HjDqRtkyRmvDGZRlA6iL5MMWa6VFuCousN4bArTHpSxRWcw-7AnfgkP1H1WdZ2622PWOviFD7O-kcrNJdYxdANqYm=w1600" alt="Caipirinha preparada no bar" style="object-position:50% 40%"><div><h2><span data-i="f1a">Beach club</span> <span class="dest" data-i="f1b">de frente pro mar</span></h2><p class="lead" data-i="f1p">Espreguiçadeiras na areia, drinks, música e o kite acontecendo na frente. Para hóspedes e para quem vem passar o dia.</p><div class="chips"><span data-i="c1">Drinks</span><span data-i="c2">Música</span><span data-i="c3">Pôr do sol</span><span data-i="c4">Kitesurf</span></div></div></section>
+<section id="cards"><h2><span data-i="ct1">Hospedagem</span> <span class="dest" data-i="ct2">e mesa</span></h2><p class="lead" data-i="cp">Quartos decorados com madeira, palha e cores do Ceará, café da manhã todos os dias e um restaurante com cozinha argentina e brasileira.</p><div class="cards"><article class="card"><div class="foto"><img data-ig="b2" src="https://cf.bstatic.com/xdata/images/hotel/max1280x900/671650672.jpg?k=4a671e198ee10ac5acd10a022ab6eefa66dcc7754c845aaaedf52eb316bfad8b" alt="Quarto com cama de casal"></div><div><h3 data-i="k1">Quartos</h3><p data-i="k1s">Ar-condicionado, Wi-Fi e banheiro privativo</p></div></article><article class="card"><div class="foto"><img data-ig="b39" src="https://cf.bstatic.com/xdata/images/hotel/max1280x900/703098761.jpg?k=9cee938319c950cf12d4120d71fdb89976f8c6c143d7bed16b51e1820ed5af90" alt="Apartamento com cozinha"></div><div><h3 data-i="k2">Com cozinha</h3><p data-i="k2s">Opções com cozinha equipada</p></div></article><article class="card"><div class="foto"><img data-ig="b61" src="https://cf.bstatic.com/xdata/images/hotel/max1280x900/704385452.jpg?k=286a61c9627142ad56b7793e9c0f374caff01412795a099e8da0765b2328f645" alt="Suco e frutas no café da manhã"></div><div><h3 data-i="k3">Café da manhã</h3><p data-i="k3s">Servido todos os dias</p></div></article><article class="card"><div class="foto"><img data-ig="i23" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RqaMR7FiUr5kC_LJ93b-5iJBHlSUrV9OgZw9zK0gw-u2kV2QwXXM2SPiWgAxwn5PdFvZpLdLX3tMDLfa_Aov1jWFLKhaPx5wjswiNUBj6rGR3vcMPSmhHaU8PW3O2uEBgJQW7ztOeujNw=w1600" alt="Café da manhã de frente para o mar" style="object-position:50% 75%"></div><div><h3 data-i="k4">Restaurante</h3><p data-i="k4s">Cozinha argentina e brasileira</p></div></article></div></section>
+<section class="faixa dir" id="reveillon"><img data-ig="b0" src="https://cf.bstatic.com/xdata/images/hotel/max1280x900/752470199.jpg?k=f786c0dff119a11d25723788f8946041af65464080c60e115b3aca2a258d8da0" alt="Kitesurfista no pôr do sol" style="object-position:50% 55%"><div><h2><span data-i="f2a">Réveillon 2027</span> <span class="dest" data-i="f2b">pé na areia</span></h2><p class="lead" data-i="f2p">Pacotes de 6 dias à beira-mar com programação no beach club: música, kitesurf e pôr do sol. As vagas são limitadas.</p><div class="chips"><span data-i="r1">6 dias</span><span data-i="r2">Beach club</span><span data-i="r3">Vagas limitadas</span></div></div></section>
+
+<section id="reservar"><img data-ig="b72" src="https://cf.bstatic.com/xdata/images/hotel/max1280x900/703119197.jpg?k=80bae5dcfdcbd07ca87f945733658d40bd823534d9493b18d7a384e3821ba81b" alt="Kites na areia do Preá">
+ <div><h2><span data-i="rt1">Reserve</span> <span class="dest" data-i="rt2">direto com a pousada</span></h2><p class="lead" data-i="rp">Escolha as datas e quantas pessoas. A mensagem vai pronta para o WhatsApp do Cabaré, e você fala direto com a equipe.</p></div>
+ <form id="form" novalidate><label><span data-i="l1">Entrada</span><input type="date" id="ent"></label><label><span data-i="l2">Saída</span><input type="date" id="sai"></label><label class="full"><span data-i="l3">Pessoas</span><select id="pes"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><p id="erro" class="full" role="alert"></p><button class="btn full" type="submit" data-i="fb">Enviar pelo WhatsApp</button></form>
+</section>
+</main>
+<footer>
+ <a class="marca" href="#topo"><b class="marca-nome">Cabaré Du Vento</b></a>
+ <div><b data-i="fl">Onde</b><span data-i="fe">Rua São José, 310 – Praia do Preá, Cruz – CE</span></div>
+ <div><b data-i="fhb">Check-in</b><span data-i="fh">A partir das 14h · check-out até 12h</span></div>
+ <div><b>Instagram</b>@cabareduvento</div>
+ <div><b>WhatsApp</b>+55 88 98173-0730</div>
+</footer>
+<a id="fixo" class="btn" href="#reservar" data-i="b0">Reservar</a>
+<script>
+const T={"pt":{"demo":"Demonstração de proposta – não é o site oficial do Cabaré Du Vento. Fotos públicas do Booking e do Google Maps.","demoL":"Demonstração de proposta – não é a página oficial do Cabaré Du Vento.","sub":"Pousada · Beach club · Restaurante","n1":"A pousada","n2":"Quartos","n3":"Réveillon","n4":"Reservas","b0":"Reservar","hk":"no melhor kite point do Preá","h1a":"Pé na areia,","h1b":"de frente pro kite","hp":"Pousada, beach club e restaurante na beira da Praia do Preá. Quartos com ar-condicionado, café da manhã e o pôr do sol mais animado da vila.","hb1":"Reservar direto","hb2":"Ver os quartos","g1":"no Google, 1.921 avaliações","g2":"no Booking","g3b":"Pé na areia","g3":"a poucos passos do mar","g4":"seguem no Instagram","st1":"Uma pousada","st2":"dentro de um beach club","sp1":"Muita gente conhece o Cabaré Du Vento pelo beach club. Quem fica hospedado acorda com o mar na porta, toma café olhando os kites e termina o dia no pôr do sol, sem precisar pegar o carro.","sp2":"Os quartos têm ar-condicionado, Wi-Fi e banheiro privativo, e alguns têm cozinha. Na varanda, rede; no jardim, sombra.","sf1":"Redes na varanda","sf2":"O jardim","f1a":"Beach club","f1b":"de frente pro mar","f1p":"Espreguiçadeiras na areia, drinks, música e o kite acontecendo na frente. Para hóspedes e para quem vem passar o dia.","c1":"Drinks","c2":"Música","c3":"Pôr do sol","c4":"Kitesurf","ct1":"Hospedagem","ct2":"e mesa","cp":"Quartos decorados com madeira, palha e cores do Ceará, café da manhã todos os dias e um restaurante com cozinha argentina e brasileira.","k1":"Quartos","k1s":"Ar-condicionado, Wi-Fi e banheiro privativo","k2":"Com cozinha","k2s":"Opções com cozinha equipada","k3":"Café da manhã","k3s":"Servido todos os dias","k4":"Restaurante","k4s":"Cozinha argentina e brasileira","f2a":"Réveillon 2027","f2b":"pé na areia","f2p":"Pacotes de 6 dias à beira-mar com programação no beach club: música, kitesurf e pôr do sol. As vagas são limitadas.","r1":"6 dias","r2":"Beach club","r3":"Vagas limitadas","rt1":"Reserve","rt2":"direto com a pousada","rp":"Escolha as datas e quantas pessoas. A mensagem vai pronta para o WhatsApp do Cabaré, e você fala direto com a equipe.","l1":"Entrada","l2":"Saída","l3":"Pessoas","fb":"Enviar pelo WhatsApp","fl":"Onde","fe":"Rua São José, 310 – Praia do Preá, Cruz – CE","fhb":"Check-in","fh":"A partir das 14h · check-out até 12h","e1":"Escolha as datas de entrada e saída.","e2":"A saída precisa ser depois da entrada.","msg":"Olá! Quero reservar no Cabaré Du Vento de {a} a {b} ({n} noites), {p} pessoas. Têm disponibilidade?","msg0":"Olá! Quero informações sobre o Cabaré Du Vento.","msgM":"Olá! Quero reservar uma mesa no restaurante do Cabaré Du Vento.","msgR":"Olá! Quero saber dos pacotes de Réveillon 2027 no Cabaré Du Vento.","lh1":"Pé na areia, de frente pro kite","lsub":"Pousada, beach club e restaurante no Preá.","lg1":"no Google","lg2":"no Preá","lg3":"Réveillon","zap":"Falar no WhatsApp","rd":"A mensagem vai pronta para o WhatsApp da pousada.","tc":"O Cabaré","lt1":"Beach club","lt1s":"Drinks, música e pôr do sol na areia","lt2":"Restaurante","lt2s":"Toque para reservar uma mesa","lt3":"Réveillon 2027","lt3s":"Pacotes de 6 dias","lt4":"Como chegar","lt4s":"Rua São José, 310 – Praia do Preá","lt4c":"Abrir no mapa","tl":"Links","a1":"Site oficial","a1s":"Quartos, beach club e reservas","a3s":"Nota 8,8","lfe":"Rua São José, 310 – Praia do Preá, Cruz – CE"},"en":{"demo":"Proposal demo – not Cabaré Du Vento's official website. Public photos from Google Maps and Booking.","demoL":"Proposal demo – not Cabaré Du Vento's official page.","sub":"Guesthouse · Beach club · Restaurant","n1":"The guesthouse","n2":"Rooms","n3":"New Year","n4":"Bookings","b0":"Book","hk":"at Preá's best kite spot","h1a":"Feet in the sand,","h1b":"facing the kites","hp":"Guesthouse, beach club and restaurant right on Preá beach. Air-conditioned rooms, breakfast and the liveliest sunset in the village.","hb1":"Book direct","hb2":"See the rooms","g1":"on Google, 1,921 reviews","g2":"on Booking","g3b":"Beachfront","g3":"a few steps from the sea","g4":"follow on Instagram","st1":"A guesthouse","st2":"inside a beach club","sp1":"Many people know Cabaré Du Vento for its beach club. Guests wake up with the sea at the door, have breakfast watching the kites and end the day at sunset, no car needed.","sp2":"Rooms have air conditioning, Wi-Fi and a private bathroom, and some have a kitchen. Hammocks on the porch, shade in the garden.","sf1":"Hammocks on the porch","sf2":"The garden","f1a":"Beach club","f1b":"facing the sea","f1p":"Loungers on the sand, drinks, music and kites right in front. For guests and for day visitors.","c1":"Drinks","c2":"Music","c3":"Sunset","c4":"Kitesurf","ct1":"Stay","ct2":"and dine","cp":"Rooms decorated with wood, thatch and the colours of Ceará, breakfast every day and a restaurant serving Argentinian and Brazilian food.","k1":"Rooms","k1s":"Air conditioning, Wi-Fi and private bathroom","k2":"With kitchen","k2s":"Options with a fitted kitchen","k3":"Breakfast","k3s":"Served every day","k4":"Restaurant","k4s":"Argentinian and Brazilian cooking","f2a":"New Year 2027","f2b":"on the beach","f2p":"6-day beachfront packages with a full beach club programme: music, kitesurfing and sunsets. Places are limited.","r1":"6 days","r2":"Beach club","r3":"Limited places","rt1":"Book","rt2":"direct with us","rp":"Choose your dates and number of guests. The message goes ready to Cabaré's WhatsApp, so you talk straight to the team.","l1":"Check-in","l2":"Check-out","l3":"Guests","fb":"Send on WhatsApp","fl":"Where","fe":"Rua São José, 310 – Preá beach, Cruz – CE","fhb":"Check-in","fh":"From 2pm · check-out by noon","e1":"Choose your check-in and check-out dates.","e2":"Check-out must be after check-in.","msg":"Hi! I'd like to book at Cabaré Du Vento from {a} to {b} ({n} nights), {p} guests. Do you have availability?","msg0":"Hi! I'd like information about Cabaré Du Vento.","msgM":"Hi! I'd like to book a table at Cabaré Du Vento's restaurant.","msgR":"Hi! I'd like to know about the New Year 2027 packages at Cabaré Du Vento.","lh1":"Feet in the sand, facing the kites","lsub":"Guesthouse, beach club and restaurant in Preá.","lg1":"on Google","lg2":"in Preá","lg3":"New Year","zap":"Chat on WhatsApp","rd":"The message goes ready to the guesthouse's WhatsApp.","tc":"Cabaré","lt1":"Beach club","lt1s":"Drinks, music and sunset on the sand","lt2":"Restaurant","lt2s":"Tap to book a table","lt3":"New Year 2027","lt3s":"6-day packages","lt4":"Getting here","lt4s":"Rua São José, 310 – Preá beach","lt4c":"Open in maps","tl":"Links","a1":"Official website","a1s":"Rooms, beach club and bookings","a3s":"Rated 8.8","lfe":"Rua São José, 310 – Preá beach, Cruz – CE"},"es":{"demo":"Demostración de propuesta – no es el sitio oficial de Cabaré Du Vento. Fotos públicas de Google Maps y Booking.","demoL":"Demostración de propuesta – no es la página oficial de Cabaré Du Vento.","sub":"Posada · Beach club · Restaurante","n1":"La posada","n2":"Habitaciones","n3":"Año Nuevo","n4":"Reservas","b0":"Reservar","hk":"en el mejor kite point del Preá","h1a":"Pies en la arena,","h1b":"frente al kite","hp":"Posada, beach club y restaurante a orillas de la playa del Preá. Habitaciones con aire acondicionado, desayuno y el atardecer más animado del pueblo.","hb1":"Reservar directo","hb2":"Ver las habitaciones","g1":"en Google, 1.921 opiniones","g2":"en Booking","g3b":"Frente al mar","g3":"a pocos pasos del agua","g4":"siguen en Instagram","st1":"Una posada","st2":"dentro de un beach club","sp1":"Mucha gente conoce el Cabaré Du Vento por su beach club. Quien se hospeda despierta con el mar en la puerta, desayuna mirando los kites y termina el día con el atardecer, sin usar el auto.","sp2":"Las habitaciones tienen aire acondicionado, Wi-Fi y baño privado, y algunas tienen cocina. Hamacas en la galería y sombra en el jardín.","sf1":"Hamacas en la galería","sf2":"El jardín","f1a":"Beach club","f1b":"frente al mar","f1p":"Reposeras en la arena, tragos, música y el kite pasando enfrente. Para huéspedes y para quien viene a pasar el día.","c1":"Tragos","c2":"Música","c3":"Atardecer","c4":"Kitesurf","ct1":"Hospedaje","ct2":"y mesa","cp":"Habitaciones decoradas con madera, paja y colores de Ceará, desayuno todos los días y un restaurante de cocina argentina y brasileña.","k1":"Habitaciones","k1s":"Aire acondicionado, Wi-Fi y baño privado","k2":"Con cocina","k2s":"Opciones con cocina equipada","k3":"Desayuno","k3s":"Servido todos los días","k4":"Restaurante","k4s":"Cocina argentina y brasileña","f2a":"Año Nuevo 2027","f2b":"en la arena","f2p":"Paquetes de 6 días frente al mar con programación en el beach club: música, kitesurf y atardeceres. Los lugares son limitados.","r1":"6 días","r2":"Beach club","r3":"Lugares limitados","rt1":"Reserva","rt2":"directo con la posada","rp":"Elige las fechas y cuántas personas. El mensaje va listo al WhatsApp del Cabaré y hablas directo con el equipo.","l1":"Entrada","l2":"Salida","l3":"Personas","fb":"Enviar por WhatsApp","fl":"Dónde","fe":"Rua São José, 310 – playa del Preá, Cruz – CE","fhb":"Check-in","fh":"Desde las 14 h · check-out hasta las 12 h","e1":"Elige las fechas de entrada y salida.","e2":"La salida tiene que ser después de la entrada.","msg":"¡Hola! Quiero reservar en Cabaré Du Vento del {a} al {b} ({n} noches), {p} personas. ¿Tienen disponibilidad?","msg0":"¡Hola! Quiero información sobre Cabaré Du Vento.","msgM":"¡Hola! Quiero reservar una mesa en el restaurante de Cabaré Du Vento.","msgR":"¡Hola! Quiero saber de los paquetes de Año Nuevo 2027 en Cabaré Du Vento.","lh1":"Pies en la arena, frente al kite","lsub":"Posada, beach club y restaurante en el Preá.","lg1":"en Google","lg2":"en el Preá","lg3":"Año Nuevo","zap":"Hablar por WhatsApp","rd":"El mensaje va listo al WhatsApp de la posada.","tc":"El Cabaré","lt1":"Beach club","lt1s":"Tragos, música y atardecer en la arena","lt2":"Restaurante","lt2s":"Toca para reservar una mesa","lt3":"Año Nuevo 2027","lt3s":"Paquetes de 6 días","lt4":"Cómo llegar","lt4s":"Rua São José, 310 – playa del Preá","lt4c":"Abrir en el mapa","tl":"Links","a1":"Sitio oficial","a1s":"Habitaciones, beach club y reservas","a3s":"Nota 8,8","lfe":"Rua São José, 310 – playa del Preá, Cruz – CE"}};
+const WHATS="5588981730730";
+const IG=window.__IG||{};
+document.querySelectorAll("img[data-ig]").forEach(i=>{const u=IG[i.dataset.ig];if(u)i.src=u;});
+document.querySelectorAll("[data-i]").forEach(el=>{if(T.pt[el.dataset.i]===undefined)T.pt[el.dataset.i]=el.textContent;});
+let lang="pt";
+const w=m=>"https://wa.me/"+WHATS+"?text="+encodeURIComponent(m);
+function setLang(l){lang=l;document.documentElement.lang={pt:"pt-BR",en:"en",es:"es"}[l];
+ document.querySelectorAll("[data-i]").forEach(el=>{const v=T[l][el.dataset.i];if(v!==undefined)el.textContent=v;});
+ document.querySelectorAll(".idiomas button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
+ document.querySelectorAll("[data-wa]").forEach(a=>a.href=w(T[l][a.dataset.wa]));
+ const er=document.getElementById("erro");if(er)er.textContent="";
+ try{localStorage.setItem("cabare-lang",l)}catch(e){}}
+document.querySelectorAll(".idiomas button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
+let inicial="";try{inicial=localStorage.getItem("cabare-lang")||""}catch(e){}
+if(!inicial){const n=(navigator.language||"pt").slice(0,2);inicial=n==="es"?"es":n==="pt"?"pt":"en";}
+setLang(inicial);
+const hoje=new Date().toISOString().slice(0,10);document.querySelectorAll('input[type=date]').forEach(i=>i.min=hoje);
+const f=document.getElementById("form");
+if(f)f.addEventListener("submit",e=>{e.preventDefault();
+ const g=id=>document.getElementById(id),er=g("erro"),fmt=d=>d.split("-").reverse().join("/"),s=id=>{const x=g(id);return x.options[x.selectedIndex].text};
+ let msg;
+ if(g("sai")){const a=g("ent").value,b=g("sai").value;if(!a||!b){er.textContent=T[lang].e1;return}
+  const n=Math.round((new Date(b)-new Date(a))/864e5);if(n<1){er.textContent=T[lang].e2;return}
+  msg=T[lang].msg.replace("{a}",fmt(a)).replace("{b}",fmt(b)).replace("{n}",n).replace("{p}",s("pes")).replace("{q}",g("qto")?s("qto"):"")}
+ else{const d=g("dia").value;if(!d){er.textContent=T[lang].e1;return}
+  msg=T[lang].msg.replace("{d}",fmt(d)).replace("{h}",g("hora")?s("hora"):"").replace("{p}",s("pes"))}
+ er.textContent="";window.open(w(msg),"_blank","noopener");});
+const fx=document.getElementById("fixo"),hero=document.querySelector(".hero");if(fx){const chk=()=>fx.classList.toggle("on",window.scrollY>hero.offsetHeight);window.addEventListener("scroll",chk,{passive:true});chk();}
+</script>
+</body>
+</html>
