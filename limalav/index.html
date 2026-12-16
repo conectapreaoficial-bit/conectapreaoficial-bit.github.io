@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lima Lav Mais – Lavanderia self-service na Praia do Preá</title>
+<meta name="description" content="Lave e seque suas roupas no Preá. Self-service 24 horas, roupas prontas em até 80 minutos e delivery para pousadas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#1468c8;--azul2:#0d4f9e;--teal:#0f8193;--gelo:#eef6fb;--tinta:#10273d;--cinza:#5b6b7a}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{font:16px/1.5 "Outfit",system-ui,sans-serif;background:#dfeef7;color:var(--tinta)}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.col{max-width:480px;margin:0 auto;background:#fff;min-height:100vh}
+.demo{font-size:12px;text-align:center;padding:6px 12px;background:var(--tinta);color:#cfe1ee}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.capa{position:relative;height:330px;background:var(--azul)}
+.capa::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,79,158,0) 45%,rgba(13,79,158,.85) 100%)}
+.idiomas{position:absolute;top:12px;right:12px;z-index:2;display:flex;background:rgba(255,255,255,.9);border-radius:99px;padding:3px}
+.idiomas button{font:600 12px "Outfit";border:0;background:none;padding:6px 10px;border-radius:99px;color:var(--tinta);cursor:pointer}
+.idiomas button[aria-pressed=true]{background:var(--azul);color:#fff}
+.marca{position:absolute;left:20px;bottom:18px;z-index:2;color:#fff}
+.marca .nome{font-weight:800;font-size:40px;line-height:.95;letter-spacing:.01em}
+.marca .nome span{color:#8fe3ee}
+.marca .tipo{font-weight:500;font-size:14px;letter-spacing:.04em;opacity:.95;margin-top:4px}
+
+.intro{padding:20px 20px 6px}
+.intro h1{font-size:25px;line-height:1.15;font-weight:700}
+.intro p{color:var(--cinza);margin-top:8px;font-size:15.5px}
+.nota{display:inline-flex;align-items:center;gap:8px;margin-top:12px;background:var(--gelo);border-radius:99px;padding:6px 12px 6px 8px;font-size:14px;font-weight:600}
+.nota b{background:#fff;border-radius:99px;padding:2px 8px;color:#d98e04}
+
+.selos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:16px 20px 4px}
+.selos div{background:var(--gelo);border-radius:14px;padding:12px 8px;text-align:center}
+.selos b{display:block;font-size:20px;font-weight:800;color:var(--azul2);line-height:1.1}
+.selos span{font-size:12.5px;color:var(--cinza);line-height:1.2;display:block;margin-top:3px}
+
+.links{display:flex;flex-direction:column;gap:10px;padding:18px 20px 6px}
+.links a{display:flex;align-items:center;gap:14px;border:1.5px solid #d5e6f1;border-radius:16px;padding:12px 14px;transition:border-color .15s,transform .15s}
+.links a:hover{border-color:var(--azul)}
+.links a:active{transform:scale(.99)}
+.links a:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+.links .ic{flex:none;width:42px;height:42px;border-radius:12px;background:var(--gelo);display:grid;place-items:center}
+.links .ic svg{width:20px;height:20px;fill:none;stroke:var(--azul2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.links b{display:block;font-weight:600;font-size:16px;line-height:1.2}
+.links small{display:block;font-size:13.5px;color:var(--cinza)}
+.links a.cta{background:var(--azul);border-color:var(--azul);color:#fff}
+.links a.cta .ic{background:rgba(255,255,255,.16)}
+.links a.cta .ic svg{stroke:#fff}
+.links a.cta small{color:#d6e8fb}
+
+h2{font-size:20px;font-weight:700;padding:24px 20px 10px}
+.fotos{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:150px 150px;gap:8px;padding:0 20px}
+.fotos figure{border-radius:16px;overflow:hidden;position:relative;margin:0}
+.fotos figure:first-child{grid-row:span 2}
+.fotos figcaption{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.92);font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:99px}
+
+.passos{list-style:none;padding:0 20px;display:grid;gap:8px;counter-reset:p}
+.passos li{counter-increment:p;display:flex;gap:12px;align-items:flex-start;background:var(--gelo);border-radius:14px;padding:12px 14px;font-size:15px}
+.passos li::before{content:counter(p);flex:none;width:26px;height:26px;border-radius:50%;background:var(--azul);color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center}
+
+.delivery{margin:20px 20px 0;border-radius:20px;background:var(--teal);color:#fff;padding:20px}
+.delivery h3{font-size:21px;line-height:1.15}
+.delivery p{font-size:15px;opacity:.95;margin:6px 0 14px}
+.delivery a{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--teal);font-weight:700;padding:11px 16px;border-radius:12px}
+
+.regras{padding:0 20px;font-size:14.5px;color:var(--cinza)}
+.regras ul{padding-left:18px;display:grid;gap:4px}
+
+.mapa{margin:0 20px;border-radius:16px;background:var(--gelo);padding:16px}
+.mapa b{display:block;font-size:16px}
+.mapa span{display:block;color:var(--cinza);font-size:14.5px}
+.mapa a{display:inline-block;margin-top:10px;font-weight:600;color:var(--azul)}
+
+footer{text-align:center;padding:30px 20px 36px;font-size:13.5px;color:var(--cinza)}
+footer b{display:block;font-weight:800;font-size:20px;color:var(--azul2);letter-spacing:.02em}
+</style>
+</head>
+<body>
+<div class="col">
+<div class="demo" data-i="demo">Demonstração de proposta – não é a página oficial da Lima Lav Mais.</div>
+
+<header class="capa">
+  <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6sFkScwYgXO7Uc4-qA4Zcjx0mIWXN1ZsX7dDPi_DcHaeQbsUHqcxIcj12M2GT6g6QrGwmgF66rywg54hgW1O8laBPgtcZzkpC16P-MVteZjPZdxCfkwRetG8I2cHK-H1bWMACICt9LbCVq=w1200" alt="Fachada azul da Lima Lav Mais na Praia do Preá">
+  <div class="idiomas" role="group" aria-label="Idioma">
+    <button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button><button data-l="es" aria-pressed="false">ES</button>
+  </div>
+  <div class="marca">
+    <div class="nome">LIMA <span>LAV</span> MAIS</div>
+    <div class="tipo" data-i="tipo">Lavanderia self-service · Praia do Preá</div>
+  </div>
+</header>
+
+<section class="intro">
+  <h1 data-i="h1">Roupa lavada e seca em até 80 minutos</h1>
+  <p data-i="sub">Você chega, coloca a roupa na máquina e vai curtir o Preá. Sabão e amaciante já entram sozinhos.</p>
+  <span class="nota"><b>★ 4,9</b><span data-i="nota">128 avaliações no Google</span></span>
+</section>
+
+<div class="selos">
+  <div><b>24h</b><span data-i="s1">todos os dias</span></div>
+  <div><b>80 min</b><span data-i="s2">lava e seca</span></div>
+  <div><b data-i="s3b">Delivery</b><span data-i="s3">na sua pousada</span></div>
+</div>
+
+<nav class="links">
+  <a class="cta" id="wa" href="https://wa.me/5588988619880" target="_blank" rel="noopener">
+    <span class="ic"><svg viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.6A8.5 8.5 0 1 1 8.2 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1.2-1.6-2-1-1 .8a5 5 0 0 1-2.9-2.9l.8-1-1-2z"/></svg></span>
+    <span><b data-i="l1">Falar no WhatsApp</b><small>(88) 98861-9880</small></span>
+  </a>
+  <a id="del" href="https://wa.me/5588988619880" target="_blank" rel="noopener">
+    <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span>
+    <span><b data-i="l2">Pedir delivery</b><small data-i="l2s">A gente busca e entrega na pousada</small></span>
+  </a>
+  <a href="https://g.co/kgs/LCBJNed" target="_blank" rel="noopener">
+    <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+    <span><b data-i="l3">Como chegar</b><small data-i="l3s">Rua da Saúde, 114 – Centro do Preá</small></span>
+  </a>
+  <a href="https://www.instagram.com/limalavmais/" target="_blank" rel="noopener">
+    <span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg></span>
+    <span><b>Instagram</b><small>@limalavmais</small></span>
+  </a>
+  <a href="https://g.page/r/Cc10Gl39w99BEBM/review" target="_blank" rel="noopener">
+    <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span>
+    <span><b data-i="l5">Avaliar no Google</b><small data-i="l5s">Leva 30 segundos e ajuda muito</small></span>
+  </a>
+  <a href="mailto:limalavmais@gmail.com">
+    <span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span>
+    <span><b>E-mail</b><small>limalavmais@gmail.com</small></span>
+  </a>
+</nav>
+
+<h2 data-i="t1">O espaço</h2>
+<div class="fotos">
+  <figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6SxnBGmgQPD3yRdicmt344DKJBpVglQbq46rFeJndtiFNBworZBIxkljQXIn1sWRFkCXGoMOTLFXS5XMf_SChQUxa1Bz-dhRpbPzDgmQTD_hr_mtTDYnPKgUZGoFLOoiyod20n0NRK5zKC=w900" alt="Sala de espera com sofá e máquinas ao fundo"><figcaption data-i="f1">Sala de espera com Wi-Fi</figcaption></figure>
+  <figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6-NopJsz3JRvB6oHgfk7fU7svdf35OtX8rINskEoVSANP_A4WFKMXp3XwtPkwxUP6K7X49YccAfYo79hG4pP7wmrFiQ7emxJxJmjMmo4qOIavGEy0D-uAypB9ixVR6gkMkqtqRAVBg9__c=w700" alt="Lavadoras e secadoras"><figcaption data-i="f2">Lavadoras e secadoras</figcaption></figure>
+  <figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb75uwEk-Z3lTTfr_-os3ABoGBSdbULfha274PyIm5om4P3ButhpcQF4txGWJBvxk6ofwJ9BtWNpIj80pgz4ExhzA623xXKBwLrkNl9Dja9_zlxNNoQLmbVmeZXAZc8cnlrOOkTnY9ZZHLZN=w700" alt="Espaço kids da lavanderia"><figcaption data-i="f3">Espaço kids</figcaption></figure>
+</div>
+
+<h2 data-i="t2">Como usar</h2>
+<ol class="passos">
+  <li data-i="p1">Coloque as roupas no cesto.</li>
+  <li data-i="p2">Escolha uma lavadora ou secadora livre.</li>
+  <li data-i="p3">Pague no totem e aperte o botão iniciar.</li>
+  <li data-i="p4">Espere o tempo da máquina e retire suas roupas.</li>
+</ol>
+
+<div class="delivery">
+  <h3 data-i="d1">Sem tempo? A gente lava pra você</h3>
+  <p data-i="d2">Buscamos as roupas na sua casa ou pousada e devolvemos limpas e secas.</p>
+  <a id="del2" href="https://wa.me/5588988619880" target="_blank" rel="noopener" data-i="d3">Pedir delivery</a>
+</div>
+
+<h2 data-i="t3">Bom saber</h2>
+<div class="regras">
+  <ul>
+    <li data-i="r1">Não precisa levar sabão: a dosagem é automática.</li>
+    <li data-i="r2">Redes e edredons (queen ou king): um por cesto.</li>
+    <li data-i="r3">Não lavamos tapetes, calçados, roupas de pet ou hospitalares.</li>
+    <li data-i="r4">Pet friendly: seu bichinho pode entrar com você.</li>
+  </ul>
+</div>
+
+<h2 data-i="t4">Onde estamos</h2>
+<div class="mapa">
+  <b>Rua da Saúde, 114 – Centro</b>
+  <span data-i="m1">Praia do Preá, Cruz – CE · rua lateral ao posto de saúde</span>
+  <a href="https://g.co/kgs/LCBJNed" target="_blank" rel="noopener" data-i="m2">Abrir no Google Maps</a>
+</div>
+
+<footer>
+  <b>LIMA LAV MAIS</b>
+  <span data-i="ft">Lavanderia self-service · aberta 24 horas</span>
+</footer>
+</div>
+
+<script>
+{
+const T={
+en:{demo:"Proposal demo – not Lima Lav Mais's official page.",tipo:"Self-service laundry · Preá beach",h1:"Clothes washed and dried in up to 80 minutes",sub:"Drop your clothes in the machine and go enjoy Preá. Detergent and softener are added automatically.",nota:"128 Google reviews",s1:"every day",s2:"wash & dry",s3b:"Delivery",s3:"to your guesthouse",l1:"Chat on WhatsApp",l2:"Order delivery",l2s:"We pick up and drop off at your guesthouse",l3:"Directions",l3s:"Rua da Saúde, 114 – Preá center",l5:"Review us on Google",l5s:"Takes 30 seconds and helps a lot",t1:"The space",f1:"Waiting area with Wi-Fi",f2:"Washers and dryers",f3:"Kids corner",t2:"How it works",p1:"Put your clothes in the basket.",p2:"Pick a free washer or dryer.",p3:"Pay at the kiosk and press start.",p4:"Wait for the cycle and take your clothes.",d1:"No time? We'll wash it for you",d2:"We pick up your clothes at your house or guesthouse and bring them back clean and dry.",d3:"Order delivery",t3:"Good to know",r1:"No need to bring detergent: dosing is automatic.",r2:"Hammocks and queen or king duvets: one per basket.",r3:"No rugs, shoes, pet or hospital clothing.",r4:"Pet friendly: your pet can come in with you.",t4:"Where we are",m1:"Preá beach, Cruz – CE · side street of the health center",m2:"Open in Google Maps",ft:"Self-service laundry · open 24 hours"},
+es:{demo:"Demostración de propuesta – no es la página oficial de Lima Lav Mais.",tipo:"Lavandería autoservicio · Playa del Preá",h1:"Ropa lavada y seca en hasta 80 minutos",sub:"Pones la ropa en la máquina y te vas a disfrutar del Preá. El jabón y el suavizante entran solos.",nota:"128 reseñas en Google",s1:"todos los días",s2:"lava y seca",s3b:"Delivery",s3:"en tu posada",l1:"Hablar por WhatsApp",l2:"Pedir delivery",l2s:"Recogemos y entregamos en tu posada",l3:"Cómo llegar",l3s:"Rua da Saúde, 114 – centro del Preá",l5:"Déjanos tu reseña en Google",l5s:"Lleva 30 segundos y ayuda mucho",t1:"El espacio",f1:"Sala de espera con Wi-Fi",f2:"Lavadoras y secadoras",f3:"Espacio kids",t2:"Cómo usar",p1:"Pon la ropa en la cesta.",p2:"Elige una lavadora o secadora libre.",p3:"Paga en el tótem y aprieta iniciar.",p4:"Espera el ciclo y retira tu ropa.",d1:"¿Sin tiempo? La lavamos por ti",d2:"Recogemos tu ropa en tu casa o posada y la devolvemos limpia y seca.",d3:"Pedir delivery",t3:"Bueno saber",r1:"No hace falta traer jabón: la dosificación es automática.",r2:"Hamacas y edredones queen o king: uno por cesta.",r3:"No lavamos alfombras, calzado, ropa de mascotas ni hospitalaria.",r4:"Pet friendly: tu mascota puede entrar contigo.",t4:"Dónde estamos",m1:"Playa del Preá, Cruz – CE · calle lateral al puesto de salud",m2:"Abrir en Google Maps",ft:"Lavandería autoservicio · abierta 24 horas"}
+};
+const M={pt:{wa:"Olá! Vim pela página da Lima Lav Mais.",del:"Olá! Quero pedir o delivery da Lima Lav Mais. Estou hospedado em: "},en:{wa:"Hi! I found Lima Lav Mais online.",del:"Hi! I'd like the laundry delivery. I'm staying at: "},es:{wa:"¡Hola! Vi la página de Lima Lav Mais.",del:"¡Hola! Quiero pedir el delivery de lavandería. Estoy hospedado en: "}};
+const orig={};document.querySelectorAll('[data-i]').forEach(e=>orig[e.dataset.i]=e.textContent);
+const base="https://wa.me/5588988619880?text=";
+function set(l){
+  document.documentElement.lang=l==="pt"?"pt-BR":l;
+  document.querySelectorAll('[data-i]').forEach(e=>{const k=e.dataset.i;e.textContent=(l!=="pt"&&T[l][k])||orig[k]});
+  document.querySelectorAll('.idiomas button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+  document.getElementById('wa').href=base+encodeURIComponent(M[l].wa);
+  document.getElementById('del').href=document.getElementById('del2').href=base+encodeURIComponent(M[l].del);
+  try{localStorage.setItem('llm-lang',l)}catch(e){}
+}
+document.querySelectorAll('.idiomas button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.l)));
+let l0="pt";try{l0=localStorage.getItem('llm-lang')||(/^en/.test(navigator.language)?"en":/^es/.test(navigator.language)?"es":"pt")}catch(e){}
+set(l0);
+}
+</script>
+</body>
+</html>
